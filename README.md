@@ -1,3 +1,25 @@
+# STATS 607 Final Project: Computational Optimization of Bank Churn Models
+
+## Start here (final-project reviewer)
+
+From the repository root, in PowerShell, Terminal or Git Bash:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest
+python demo.py --synthetic --output results/smoke
+python extra_experiments.py --synthetic --repeats 1 --output results/extra_smoke_local
+```
+
+The two synthetic scripts are the self-contained quick demo; no external dataset is required. Do not use synthetic results as bank-data results. To reproduce the submitted real-data experiments (hardware-dependent duration):
+
+```bash
+python demo.py --repeats 3 --output results/final
+python extra_experiments.py --repeats 3 --jobs 2 --output results/extra
+```
+
+The archive includes the completed Windows outputs in both result folders. The main computational contributions are exact KNN neighbor reuse, batched KNN prediction, stable/fused logistic calculations, and RBF kernel reuse and parallel grid search. The legacy R analysis and Python pipeline are retained below. Use `demo.py` and `extra_experiments.py` for the final project, not the legacy `make reproduce` target.
+
 # Reproducible Bank Customer Churn Project — Python Version
 
 ## Purpose
@@ -160,3 +182,74 @@ Then open:
 ```text
 results/report/churn_report.html
 ```
+
+## Final Project: computational optimization
+
+The original four-stage workflow remains unchanged. The new `demo.py` benchmarks the original model specifications against a stable unregularized logistic solver, cached KNN cross-validation, and successive halving for tree and SVM. Both sides use the original exclusions, seed, split, and candidate grids. All searches use one worker for a controlled comparison; halving may choose different parameters and need not improve speed or AUC. KNN prediction-only timings compare loop, full matrix and batched implementations separately. Floating-point distance ties may affect neighbor selection.
+
+From the project root, install dependencies and run:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest
+python demo.py --synthetic --output results/smoke
+python demo.py --repeats 3 --output results/final
+```
+
+The synthetic demo is self-contained and does not require the CSV. The real-data run uses the included CSV; full SVM searches may take longer depending on hardware. The benchmark CSV is updated after each completed model; PNGs and KNN prediction comparison are written after all model searches finish. Synthetic results are not real-bank results. The submitted results/final folder contains the completed Windows benchmark. Review the dataset license before publishing the raw CSV.
+
+## Final Project v2: supplementary experiments
+
+This version retains `demo.py`, the original project, and the user's previously completed
+real-data benchmark (in `results/final/`, from a Windows run). The extra script does not
+modify that folder. Run the following from the project root using PowerShell or Git Bash:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pytest
+python extra_experiments.py --synthetic --repeats 1 --output results/extra_smoke_local
+python extra_experiments.py --repeats 3 --jobs 2 --output results/extra
+```
+
+The last command uses the real CSV and the same eight numeric predictors, seed 123,
+80/20 stratified split, five-fold stratified cross-validation and original candidate grids.
+It runs the following experiments and saves raw timing rows and plots when applicable:
+
+- **Logistic stability:** a deterministic 18-case stress test of naive versus stable Bernoulli
+  loss, plus separate versus fused objective/gradient calculations for the custom solver.
+  This does not demonstrate superiority to scikit-learn's numerical implementation.
+- **KNN scalability:** 1,000, 2,000, 4,000 and 8,000 training rows (real data), with a fixed
+  held-out set. A fixed random permutation defines nested smaller subsets. The full-size
+  benchmark retains original row order. Timing includes CV and refit, not test prediction.
+- **KNN memory:** prediction-only benchmark in a fresh spawned process per method, K=23;
+  RSS sampled approximately every 2 ms; incremental RSS is peak minus the post-fit baseline.
+  This is a sampled estimate, can miss transient allocations, and varies with OS and allocator.
+  The `distance_workspace_mib` column is the size of just one distance buffer, not total RSS.
+- **SVM:** serial grid, successive halving, two-worker threaded grid, 512 MiB libsvm cache,
+  and one precomputed RBF kernel per CV fold reused across all C values. The exact grid methods
+  use the same five candidates and refit an ordinary RBF SVC. Kernel scaling and gamma are
+  estimated separately inside each training fold. The precomputed kernel may be slower and
+  requires substantial memory: about 391 MiB for two explicit arrays at full training size,
+  plus other allocations. `--kernel-mib 512` guards explicit arrays, not peak process RSS.
+  If memory is constrained, `--kernel-mib 256` skips precomputed kernels. `--jobs 1` reduces
+  parallel grid memory/CPU usage (but does not test a parallel speedup).
+  Halving may select another C; its final CV score may use different resources. Stage timing
+  is an estimated sum of recorded mean fold fit/score times, not a line-by-line CPU profile.
+  All timing includes search and refit, and excludes held-out prediction. No speedup is guaranteed.
+
+For independent execution, use the same output directory and `--only stability`, `--only scale`,
+`--only memory`, or `--only svm`. To re-run a single experiment use the desired `--repeats`.
+The SVM progress table is updated after each method; the summary is written only on completion.
+The real run can be substantially slower than the synthetic smoke test. Use the smoke test as
+an independent demo under 30 minutes; actual timing is hardware-dependent.
+
+### Outputs
+
+`results/extra/` contains `svm_summary.csv`, `svm_runs.csv`, `svm_progress.csv`,
+`svm_halving_stages.csv`, `svm_speedup.png`, `knn_scalability.csv`,
+`knn_scalability_runs.csv`, `knn_scalability.png`, `knn_memory.csv`, `knn_memory.png`,
+`logistic_stability.csv`, `logistic_stability.png`, `logistic_fused_runs.csv`, and environment metadata.
+
+### Validation and limitations
+
+The submitted `results/final/` and `results/extra/` contain the two completed real-data benchmark runs supplied from the same Windows computer. The supplementary environment JSON records Python 3.13.6, scikit-learn 1.8.0, 32 logical CPUs, one BLAS/OpenMP thread, two workers for parallel grid search, and three repetitions. KNN RSS measurements are one sampled run per method, not repeated medians. The original grid baseline in the benchmark is controlled serial search; it is not a speed claim against every possible parallel configuration of the legacy workflow. Logistic stability is compared against a naive formula, not against scikit-learn. Halving is approximate and may select different parameters. Kernel reuse has quadratic memory requirements. The raw CSV is included in this private archive; check its redistribution license before publishing it to a public repository.

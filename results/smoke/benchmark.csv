@@ -1,0 +1,9 @@
+model,method,seconds,auc,accuracy,cv_auc,params,repeats
+Logistic Regression,original,0.02148019999731332,0.976175,0.92,0.9773668194436308,{},1
+Logistic Regression,optimized,0.02902469993568957,0.976175,0.92,0.9773746319436306,{},1
+Decision Tree,original,0.2729382000397891,0.953125,0.9225,0.9382723090684694,{'ccp_alpha': 0.005},1
+Decision Tree,optimized,0.3238224999513477,0.9312625,0.9075,0.9284634882588186,{'ccp_alpha': 0.01},1
+KNN,original,0.26280909997876734,0.987825,0.9525,0.9865114892488476,{'kneighborsclassifier__n_neighbors': 17},1
+KNN,optimized,0.06358340010046959,0.987825,0.9525,0.9865114892488476,{'n_neighbors': 17},1
+SVM,original,0.347623199922964,0.984925,0.9475,0.9859841488559123,"{'svc__C': 4.0, 'svc__gamma': 'scale'}",1
+SVM,optimized,0.5656289999606088,0.984925,0.9475,0.9859841488559123,"{'svc__C': 4.0, 'svc__gamma': 'scale'}",1
