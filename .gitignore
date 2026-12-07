@@ -21,3 +21,6 @@ results/report/*.html
 .idea/
 .DS_Store
 Thumbs.db
+
+# Newly reproduced outputs (historical reports use results/final and results/extra)
+results/reproduction/

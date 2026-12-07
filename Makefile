@@ -1,7 +1,10 @@
-.PHONY: setup check-env check-data reproduce test clean
-
+.DEFAULT_GOAL := all
+.PHONY: all setup check-env check-data reproduce demo benchmark test clean stability memory figures verify
 PYTHON ?= python
-
+PIP_ARGS ?=
+REPEATS ?= 3
+JOBS ?= 2
+OUT ?= results/reproduction
 ifeq ($(OS),Windows_NT)
 VENV_PYTHON := .venv/Scripts/python.exe
 else
@@ -9,31 +12,44 @@ VENV_PYTHON := .venv/bin/python
 endif
 
 setup:
-	$(PYTHON) -m venv .venv
-	$(VENV_PYTHON) -m pip install --upgrade pip
-	$(VENV_PYTHON) -m pip install -r requirements.txt
-	@echo "Environment ready."
+	$(PYTHON) -c "from pathlib import Path; import venv; p=Path('$(VENV_PYTHON)'); venv.EnvBuilder(with_pip=True).create('.venv') if not p.exists() else None"
+	$(VENV_PYTHON) -m pip install $(PIP_ARGS) -r requirements.txt
 
-check-env:
-	@test -f "$(VENV_PYTHON)" || (echo "ERROR: project environment is missing. Run 'make setup' first." && exit 1)
+check-env: setup
+	$(VENV_PYTHON) -c "import numpy, scipy, pandas, sklearn, matplotlib, psutil, pytest"
 
 check-data:
-	@test -f "data/raw/Bank Customer Churn Prediction.csv" || (echo "ERROR: missing data/raw/Bank Customer Churn Prediction.csv" && echo "See README.md for data download instructions." && exit 1)
+	$(PYTHON) -c "from pathlib import Path; p=Path('data/raw/Bank Customer Churn Prediction.csv'); assert p.is_file(), 'Missing real CSV: see README.md'"
 
+all: test benchmark
 
-reproduce: check-env check-data
-	@echo "Reproducing bank-churn analysis with Python..."
+demo: setup check-data
+	$(VENV_PYTHON) demo.py --repeats 1 --output $(OUT)/demo
+
+benchmark: setup check-data
+	$(VENV_PYTHON) demo.py --repeats $(REPEATS) --output $(OUT)/final
+	$(VENV_PYTHON) extra_experiments.py --repeats $(REPEATS) --jobs $(JOBS) --output $(OUT)/extra
+
+stability: setup check-data
+	$(VENV_PYTHON) extra_experiments.py --only stability --repeats $(REPEATS) --output $(OUT)/extra
+
+memory: setup check-data
+	$(VENV_PYTHON) extra_experiments.py --only memory --repeats 1 --output $(OUT)/extra
+
+figures: setup
+	$(VENV_PYTHON) -m optimization.figures --output $(OUT)/figures
+
+verify: setup
+	$(VENV_PYTHON) -m optimization.verify_results
+
+test: setup
+	$(VENV_PYTHON) -m pytest
+
+reproduce: setup check-data
 	$(VENV_PYTHON) src/pipeline/01_prepare_data.py
 	$(VENV_PYTHON) src/pipeline/02_train_models.py
 	$(VENV_PYTHON) src/analysis/03_make_results.py
 	$(VENV_PYTHON) src/analysis/04_render_report.py
-	@echo "Complete. Open results/report/churn_report.html"
-
-test: check-env
-	$(VENV_PYTHON) -m pytest
 
 clean:
-	rm -f data/processed/churn_clean.csv data/processed/train.csv data/processed/test.csv data/processed/training_medians.json
-	rm -f artifacts/models/*.joblib artifacts/models/*.json
-	rm -f results/tables/*.csv results/figures/*.png results/report/*.html
-	@echo "Generated files removed. Source files are unchanged."
+	$(PYTHON) -c "from pathlib import Path; import shutil; shutil.rmtree('results/reproduction', ignore_errors=True); [p.unlink() for pattern in ('data/processed/*.csv','data/processed/*.json','artifacts/models/*.joblib','artifacts/models/*.json','results/tables/*.csv','results/figures/*.png','results/report/*.html') for p in Path('.').glob(pattern)]"
