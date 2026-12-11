@@ -1,0 +1,3 @@
+method,repeat,profiled_seconds,function_calls,primitive_calls,kneighbors_calls,knn_predict_proba_calls,query_path_calls,query_path_seconds,query_path_share_percent,best_k,cv_auc,test_auc,max_probability_difference
+cached,2,0.324450543,172747,172542,5,0,5,0.194523351,59.95470039943809,23,0.8185857306584738,0.8159615701988583,0.0
+original,2,2.6810159239999996,510773,503945,50,50,50,1.992954998,74.3358135309606,23,0.8185857306584738,0.8159615701988583,0.0

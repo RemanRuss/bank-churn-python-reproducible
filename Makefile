@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := all
-.PHONY: all setup check-env check-data reproduce demo benchmark test clean stability memory figures verify
+.PHONY: all setup check-env check-data reproduce demo benchmark test clean stability memory figures verify profile verify-profile
 PYTHON ?= python
 PIP_ARGS ?=
 REPEATS ?= 3
@@ -21,7 +21,7 @@ check-env: setup
 check-data:
 	$(PYTHON) -c "from pathlib import Path; p=Path('data/raw/Bank Customer Churn Prediction.csv'); assert p.is_file(), 'Missing real CSV: see README.md'"
 
-all: test benchmark
+all: test benchmark profile
 
 demo: setup check-data
 	$(VENV_PYTHON) demo.py --repeats 1 --output $(OUT)/demo
@@ -29,6 +29,13 @@ demo: setup check-data
 benchmark: setup check-data
 	$(VENV_PYTHON) demo.py --repeats $(REPEATS) --output $(OUT)/final
 	$(VENV_PYTHON) extra_experiments.py --repeats $(REPEATS) --jobs $(JOBS) --output $(OUT)/extra
+
+profile: setup check-data
+	$(VENV_PYTHON) -m optimization.profile_knn --repeats $(REPEATS) --output $(OUT)/profile
+	$(VENV_PYTHON) -m optimization.verify_profile --output $(OUT)/profile
+
+verify-profile: setup
+	$(VENV_PYTHON) -m optimization.verify_profile
 
 stability: setup check-data
 	$(VENV_PYTHON) extra_experiments.py --only stability --repeats $(REPEATS) --output $(OUT)/extra

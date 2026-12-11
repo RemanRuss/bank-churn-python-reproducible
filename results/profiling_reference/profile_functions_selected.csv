@@ -1,0 +1,1059 @@
+method,repeat,file,line,function,calls,primitive_calls,self_seconds,cumulative_seconds,self_share
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,140,__call__,100,50,1.9528630660000001,2.642150607,0.7284041278973025
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,467,_fit,51,51,0.201070977,0.26951758400000003,0.07499805398395688
+original,2,~,0,<method 'argsort' of 'numpy.ndarray' objects>,104,104,0.042551302,0.042551302,0.01587133504843741
+original,2,~,0,<method 'reduce' of 'numpy.ufunc' objects>,1374,1374,0.034924887,0.034924887,0.01302673612915102
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,314,predict_proba,50,50,0.020492567,2.0203799470000003,0.007643582724203172
+original,2,/usr/lib/python3.13/inspect.py,2383,_signature_from_function,1225,1225,0.017204898,0.04986352,0.006417305412468711
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,725,check_array,1411,1411,0.016047369000000002,0.07650721,0.005985555272666111
+original,2,~,0,<built-in method builtins.isinstance>,63491,63491,0.014037154000000001,0.023995378,0.00523575927854131
+original,2,/usr/lib/python3.13/inspect.py,2754,__init__,7753,7753,0.010170631000000001,0.018448847,0.0037935735140378086
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,1075,transform,101,101,0.008396758,0.032589269000000004,0.003131931416308888
+original,2,~,0,<built-in method builtins.hasattr>,38468,38468,0.008277889,0.008281515,0.0030875941190418687
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/extmath.py,1114,_incremental_mean_and_var,51,51,0.00824894,0.043133597,0.003076796346547922
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_indexing.py,37,_array_indexing,200,200,0.007986472,0.011695931000000001,0.0029788976367154173
+original,2,/usr/lib/python3.13/inspect.py,2487,_signature_from_callable,1225,1225,0.007628294000000001,0.06311382800000001,0.0028452997730124643
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,103,_assert_all_finite,656,656,0.007106942000000001,0.024506188,0.0026508391600288017
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,209,_get_param_names,721,721,0.0067798830000000004,0.041128351,0.0025288484634901414
+original,2,~,0,<built-in method numpy.array>,3432,3432,0.006417015000000001,0.007996881,0.0023935012629190196
+original,2,~,0,<built-in method _abc._abc_instancecheck>,10322,10322,0.0052822170000000005,0.006488212,0.0019702296255365327
+original,2,/usr/lib/python3.13/warnings.py,170,simplefilter,3015,3015,0.005145095000000001,0.011318506,0.001919084088215211
+original,2,/usr/lib/python3.13/copy.py,119,deepcopy,4209,1687,0.005036843,0.012499332,0.0018787068569459198
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,348,_unique1d,505,505,0.004819235000000001,0.053660914000000004,0.0017975406102063874
+original,2,/usr/lib/python3.13/inspect.py,3042,__init__,1225,1225,0.00474232,0.007439930000000001,0.0017688518585613597
+original,2,~,0,<method 'get' of 'dict' objects>,26379,26379,0.004447207,0.004447207,0.0016587767943447697
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,371,_num_samples,966,966,0.004152307,0.010099298000000001,0.0015487811776234719
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,35,get_config,9132,9132,0.004095471,0.010100370000000001,0.001527581751133232
+original,2,/usr/lib/python3.13/warnings.py,188,_add_filter,3515,3515,0.00409422,0.006604988,0.0015271151369707422
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/multiclass.py,240,type_of_target,302,302,0.004056728,0.06332137,0.0015131308858275922
+original,2,~,0,<built-in method builtins.getattr>,14844,14694,0.0038726520000000003,0.004499378,0.0014444718382060609
+original,2,~,0,<built-in method numpy._core._multiarray_umath._unique_hash>,452,452,0.0037458,0.0037458,0.0013971569383337988
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1152,__sklearn_tags__,251,251,0.0036843320000000002,0.020005339,0.001374229808565658
+original,2,<frozen abc>,117,__instancecheck__,10322,10322,0.003472235,0.009960447,0.0012951191258944574
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,660,_check_device,3725,3725,0.003467476,0.004359737000000001,0.0012933440525137293
+original,2,/usr/lib/python3.13/enum.py,695,__call__,7753,7753,0.003402008,0.004853973,0.0012689249510030142
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,372,_preprocess_dtype,1314,1314,0.003339804,0.004291736,0.0012457232984342396
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/numpy/_aliases.py,89,asarray,3121,3121,0.003257714,0.011984481,0.0012151043083472564
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,857,_asarray_with_order,1763,1763,0.003203482,0.016058801,0.0011948761554614327
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,28,validate_parameter_constraints,256,255,0.00311821,0.016126368000000002,0.0011630703018532316
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,293,_remove_non_arrays,1766,1766,0.0031038610000000003,0.010408212,0.0011577182262196817
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,104,make_constraint,2212,2159,0.0030068720000000003,0.006771702,0.0011215420143845444
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,331,get_namespace,6147,6147,0.0029674410000000003,0.009581607,0.0011068345299391816
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1212,__init__,51,51,0.002924032,0.006782702000000001,0.0010906432795958286
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,27,_get_threadlocal_config,9844,9844,0.00286716,0.004817255,0.0010694304253599056
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,187,wrapper,303,102,0.002843099,0.151298771,0.001060455842335385
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,908,_in1d,50,50,0.002834314,0.005021375000000001,0.001057179099395756
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,385,isdtype,1314,1314,0.0027656300000000003,0.007998055,0.001031560452604011
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_label.py,465,label_binarize,50,50,0.002738705,0.037465453,0.001021517617811807
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,475,__sklearn_tags__,1711,1711,0.00270541,0.004275673000000001,0.0010090988180195533
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,98,_clone_parametrized,1246,103,0.0026521360000000003,0.023045813000000002,0.000989227992366076
+original,2,~,0,<method 'append' of 'list' objects>,13192,13192,0.002587577,0.002587577,0.000965147941433861
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,844,confusion_matrix_at_thresholds,50,50,0.002561767,0.036818834,0.0009555209937648995
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/multiclass.py,129,is_multilabel,302,302,0.002508984,0.014255859000000001,0.0009358333076428234
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,417,get_namespace_and_device,858,858,0.002468257,0.016860582000000002,0.0009206424243528666
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,69,_wrapreduction,912,912,0.002467913,0.034497535,0.000920514114783005
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,1964,isscalar,151,151,0.0024243800000000003,0.002886047,0.0009042766133156323
+original,2,/usr/lib/python3.13/warnings.py,509,__exit__,2115,2115,0.00234775,0.002688825,0.0008756941646572631
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,240,get_params,721,721,0.002318432,0.04413145,0.000864758757770064
+original,2,~,0,<method 'astype' of 'numpy.ndarray' objects>,504,504,0.002283293,0.002283293,0.0008516521590044836
+original,2,~,0,<method 'cumsum' of 'numpy.ndarray' objects>,153,153,0.00226828,0.00226828,0.0008460524160616663
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1583,_is_fitted,352,302,0.002227474,0.003601476,0.0008308320663297934
+original,2,/usr/lib/python3.13/inspect.py,764,unwrap,1225,1225,0.0021959510000000002,0.003975289,0.0008190742100195003
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1888,_get_sequential_output,202,52,0.002123335,2.667915749,0.0007919889550048045
+original,2,/usr/lib/python3.13/inspect.py,3089,<genexpr>,8978,8978,0.001961095,0.00269761,0.0007314745811259867
+original,2,/usr/lib/python3.13/inspect.py,176,get_annotations,1225,1225,0.001903802,0.002946479,0.000710104696864158
+original,2,~,0,<method 'copy' of 'dict' objects>,9183,9183,0.0018347250000000002,0.0018347250000000002,0.0006843394638487051
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,63,set_config,712,712,0.001819288,0.002527973,0.0006785815719011747
+original,2,/usr/lib/python3.13/inspect.py,3148,_bind,102,102,0.001801124,0.002617322,0.0006718065282181444
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/shape_base.py,220,vstack,50,50,0.0017148240000000002,0.002184979,0.0006396172378721017
+original,2,/usr/lib/python3.13/inspect.py,3373,signature,1225,1225,0.0017043470000000002,0.066074255,0.0006357093908853636
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,233,config_context,712,712,0.001679392,0.0046941050000000005,0.0006264013521763775
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2793,validate_data,253,253,0.0016494060000000002,0.038160756000000004,0.0006152167860081686
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,9,is_df_or_series,2068,2068,0.0016410740000000002,0.0041994910000000005,0.0006121090088683862
+original,2,~,0,<method 'isidentifier' of 'str' objects>,7753,7753,0.001608014,0.001608014,0.0005997778624160086
+original,2,/usr/lib/python3.13/warnings.py,488,__enter__,2115,2115,0.0015901200000000002,0.002113171,0.0005931035268256021
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/_internal.py,32,wrapped_f,1463,1463,0.001583266,0.047863805,0.0005905470332447008
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,318,_num_features,253,253,0.0015337240000000002,0.00174412,0.0005720682172270456
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,1147,roc_curve,50,50,0.001528906,0.041384978,0.0005702711372631147
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,253,unique_values,352,352,0.001524359,0.032613883,0.0005685751383847433
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,1391,diff,201,201,0.0014851530000000001,0.002004703,0.0005539515773499003
+original,2,/usr/lib/python3.13/enum.py,1156,__new__,7753,7753,0.0014519650000000002,0.0014519650000000002,0.0005415726878017605
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,756,kneighbors,50,50,0.001439437,1.992954998,0.0005368998323040173
+original,2,~,0,<method 'flatten' of 'numpy.ndarray' objects>,505,505,0.001413093,0.001413093,0.0005270737064074224
+original,2,~,0,<built-in method _warnings._filters_mutated>,7845,7845,0.001409043,0.001409043,0.0005255630850180658
+original,2,/usr/lib/python3.13/warnings.py,131,filterwarnings,500,500,0.0013850050000000001,0.0037045330000000003,0.000516597080831065
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_sparse.py,10,issparse,6002,6002,0.001357738,0.007061856,0.0005064266824548709
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,170,device,908,908,0.001336603,0.007546205,0.0004985434767600434
+original,2,/usr/lib/python3.13/copy.py,248,_reconstruct,252,252,0.001323493,0.007513669000000001,0.0004936535393737558
+original,2,/usr/lib/python3.13/inspect.py,2807,name,16709,16709,0.0013225910000000001,0.0013225910000000001,0.0004933170997458053
+original,2,~,0,<built-in method builtins.len>,6385,6334,0.001318966,0.0013352070000000001,0.0004919650003540972
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,488,array_namespace,101,101,0.001277445,0.002294328,0.0004764779606732393
+original,2,/usr/lib/python3.13/enum.py,199,__get__,3524,3524,0.001262357,0.001839838,0.0004708502432602486
+original,2,/usr/lib/python3.13/inspect.py,3094,from_callable,1225,1225,0.0012560800000000001,0.064369908,0.0004685089666032138
+original,2,~,0,<built-in method builtins.next>,1579,1579,0.0012341490000000001,0.0061102280000000005,0.000460328858531614
+original,2,~,0,<method 'remove' of 'list' objects>,2015,2015,0.0012271690000000002,0.0012271690000000002,0.0004577253678408217
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_validation.py,667,_fit_and_score,50,50,0.0012244550000000002,2.632552531,0.0004567130650134849
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1319,wrapper,154,1,0.001183872,2.6824972120000004,0.0004415758927062607
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2338,sum,708,708,0.0011813420000000002,0.033888228,0.0004406322205790824
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,926,partial_fit,51,51,0.001174392,0.057190156000000006,0.0004380399196763593
+original,2,~,0,<method 'sort' of 'numpy.ndarray' objects>,503,503,0.001135759,0.001135759,0.00042363008359364013
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,145,unique,505,505,0.001122076,0.055137686000000005,0.00041852642125522874
+original,2,~,0,<method '__contains__' of 'frozenset' objects>,7753,7753,0.0010910070000000002,0.0010910070000000002,0.00040693790373771776
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,247,ones_like,50,50,0.0010817910000000001,0.001096476,0.00040350040084282627
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_tags.py,250,get_tags,1660,907,0.001076918,0.024191315,0.000401682806267435
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,264,get_index_dtype,50,50,0.001042944,0.002453909,0.00038901074427187933
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,662,_ensure_no_complex_data,1411,1411,0.000955814,0.00135392,0.0003565118697892524
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_response.py,116,_get_response_values,50,50,0.0009326,2.0549735840000003,0.00034785321178122186
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,369,_score,50,50,0.000928925,2.209472555,0.0003464824627427316
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,25,is_pandas_df_or_series,2068,2068,0.000919477,0.0011728790000000002,0.0003429584254867709
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,308,_use_interchange_protocol,1166,1166,0.000914614,0.00189762,0.00034114456084073603
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1361,column_or_1d,251,251,0.000902303,0.009949316000000001,0.0003365526448100277
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,86,is_polars_df_or_series,2268,2268,0.0008995990000000001,0.0008995990000000001,0.0003355440719120474
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,448,__enter__,505,505,0.0008971080000000001,0.0018388330000000002,0.0003346149465093592
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/extmath.py,1059,_safe_accumulator_op,204,204,0.000896327,0.031547397000000005,0.0003343236390266215
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,141,_get_active_backend,101,101,0.0008941140000000001,0.0017898760000000001,0.00033349820566004227
+original,2,~,0,<built-in method builtins.id>,7751,7751,0.000874691,0.000874691,0.0003262535638710366
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_indexing.py,181,_determine_key_type,200,200,0.000864843,0.004147223,0.0003225803294408184
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,439,_binary_roc_auc_score,50,50,0.0008538,0.051786290000000006,0.00031846136845250616
+original,2,~,0,<built-in method _abc._abc_subclasscheck>,1429,1429,0.000837591,0.000837591,0.00031241552595865903
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,533,__sklearn_tags__,705,705,0.0008343920000000001,0.003352631,0.00031122232155753515
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,512,_fit,51,51,0.000826228,0.09129050100000001,0.00030817720723094077
+original,2,~,0,<built-in method numpy.asarray>,2068,2068,0.0008251290000000001,0.0008251290000000001,0.0003077672879946685
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,846,__sklearn_tags__,755,755,0.000808635,0.0027571550000000003,0.00030161514251416294
+original,2,/usr/lib/python3.13/contextlib.py,108,__init__,458,458,0.0008054620000000001,0.001005321,0.0003004316359293658
+original,2,/usr/lib/python3.13/warnings.py,462,__init__,2115,2115,0.0008039200000000001,0.0008039200000000001,0.00029985648082260334
+original,2,~,0,<method 'update' of 'set' objects>,1970,1970,0.00079537,0.00079537,0.0002966673912228505
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/integrate/_quadrature.py,21,trapezoid,50,50,0.000775711,0.0021429960000000003,0.000289334723101033
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/metaestimators.py,35,_get_params,257,257,0.000773674,0.02320969,0.000288574936491127
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,45,is_pandas_df,1419,1419,0.0007679150000000001,0.0009678620000000001,0.00028642687017475555
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_unique.py,81,cached_unique,302,302,0.0007546790000000001,0.030859193000000004,0.00028148993567857683
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,44,clone,1246,103,0.000744493,0.023522731,0.0002776906296361111
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,1164,__sklearn_tags__,755,755,0.0007444670000000001,0.0035016220000000002,0.00027768093181978435
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,43,auc,50,50,0.000739279,0.008313880000000001,0.00027574584446966535
+original,2,/usr/lib/python3.13/inspect.py,2962,apply_defaults,102,102,0.000727946,0.000971705,0.0002715187155300164
+original,2,/usr/lib/python3.13/re/__init__.py,330,_compile,500,500,0.0007244850000000001,0.001064838,0.00027022778697975393
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,199,_unique_kwargs,352,352,0.000722431,0.021319906000000003,0.00026946165948994196
+original,2,/usr/lib/python3.13/copy.py,173,_deepcopy_atomic,3402,3402,0.000716998,0.000716998,0.0002674351888705903
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,472,roc_auc_score,50,50,0.000714867,0.126188712,0.00026664034092473376
+original,2,/usr/lib/python3.13/inspect.py,386,isfunction,2501,2501,0.000714076,0.0009463280000000001,0.0002663453035126397
+original,2,/usr/lib/python3.13/uuid.py,142,__init__,51,51,0.0007113,0.0008179390000000001,0.00026530987512329304
+original,2,~,0,<method 'reshape' of 'numpy.ndarray' objects>,511,511,0.000708436,0.000708436,0.00026424162335560977
+original,2,~,0,<method '__reduce_ex__' of 'object' objects>,252,252,0.000703238,0.000703238,0.00026230280607613435
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_response.py,16,_process_predict_proba,50,50,0.000699081,0.001691254,0.0002607522744426639
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,30,__init__,50,50,0.000694526,0.005793205,0.0002590532916208073
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,562,fit,51,51,0.0006905360000000001,0.37338825200000003,0.00025756504980758933
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,267,flip,100,100,0.00068782,0.00177902,0.0002565520009943813
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,467,argsort,50,50,0.0006815310000000001,0.005451967,0.00025420624842211874
+original,2,~,0,<method 'items' of 'dict' objects>,2808,2808,0.0006789630000000001,0.0006789630000000001,0.00025324840256338597
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_indexing.py,265,_safe_indexing,200,200,0.0006769430000000001,0.01701667,0.0002524949568333859
+original,2,/usr/lib/python3.13/functools.py,36,update_wrapper,200,200,0.0006754970000000001,0.0018013760000000001,0.00025195560904844524
+original,2,/usr/lib/python3.13/copy.py,232,_keep_alive,806,806,0.000667362,0.0008532450000000001,0.00024892131151698456
+original,2,/usr/lib/python3.13/contextlib.py,145,__exit__,458,458,0.00065708,0.004640197,0.00024508619815269704
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,720,_is_extension_array_dtype,1411,1411,0.000654788,0.000999368,0.0002442312983442019
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,65,is_pyarrow_data,2268,2268,0.00063648,0.00063648,0.00023740254367843886
+original,2,/usr/lib/python3.13/copy.py,218,_deepcopy_dict,303,302,0.000634484,0.002314493,0.00023665804977889425
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,154,_single_array_device,1059,1059,0.000625708,0.002168835,0.000233384663775686
+original,2,/usr/lib/python3.13/contextlib.py,136,__enter__,458,458,0.000624118,0.0023664140000000003,0.00023279160500801267
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,324,full,50,50,0.00061894,0.0006873490000000001,0.0002308602475872501
+original,2,~,0,<method 'nonzero' of 'numpy.ndarray' objects>,100,100,0.000618333,0.000618333,0.00023063384087531445
+original,2,/usr/lib/python3.13/copy.py,201,_deepcopy_tuple,252,252,0.000615258,0.004114281,0.0002294868875982104
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1969,__call__,51,1,0.000614632,2.667981934,0.0002292533940204975
+original,2,~,0,<built-in method builtins.setattr>,1904,1904,0.0006068530000000001,0.0006068530000000001,0.00022635188197412594
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,264,__init__,1922,1922,0.000603358,0.000603358,0.00022504827166405152
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/metaestimators.py,57,_set_params,51,51,0.0005992840000000001,0.015611289,0.0002235286984442395
+original,2,~,0,<method 'insert' of 'list' objects>,2015,2015,0.0005935210000000001,0.0005935210000000001,0.00022137914015612546
+original,2,/usr/lib/python3.13/inspect.py,2819,kind,9446,9446,0.000592519,0.000592519,0.00022100540123461053
+original,2,~,0,<built-in method numpy.zeros>,251,251,0.000591038,0.000591038,0.00022045299869692236
+original,2,/usr/lib/python3.13/enum.py,1337,value,3524,3524,0.000577481,0.000577481,0.00021539633346840208
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,701,__sklearn_tags__,705,705,0.000576288,0.002432468,0.00021495135289617925
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1621,check_is_fitted,301,251,0.000562401,0.008172506000000001,0.00020977159999889658
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,51,_wrapfunc,661,661,0.0005583140000000001,0.007453406,0.0002082471778709212
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,6879,is_masked,452,452,0.0005524750000000001,0.000856995,0.00020606927211969822
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1376,_initialize_backend,102,51,0.000551191,0.0009577850000000001,0.00020559034919033183
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,327,_iter,202,202,0.0005424150000000001,0.0005585400000000001,0.0002023169631871236
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,452,__sklearn_tags__,705,705,0.000540202,0.003892833,0.0002014915298205443
+original,2,~,0,<method 'reset' of '_contextvars.ContextVar' objects>,516,516,0.0005320310000000001,0.0005320310000000001,0.00019844380454340046
+original,2,~,0,<built-in method scipy.sparse._sparsetools.csr_todense>,50,50,0.0005247790000000001,0.0005247790000000001,0.00019573885977411306
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/numpy/_info.py,194,dtypes,152,152,0.000522051,0.000522051,0.0001947213350456773
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,338,set_params,102,51,0.000517537,0.014932713,0.00019303764493418208
+original,2,/usr/lib/python3.13/queue.py,46,__init__,51,51,0.000507801,0.000886032,0.00018940618571275597
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,999,<genexpr>,51,51,0.0005069040000000001,0.024342020000000002,0.0001890716110494837
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,81,_is_constant_feature,51,51,0.000504977,0.0022131720000000002,0.00018835285366249844
+original,2,~,0,<built-in method numpy._core._multiarray_umath._make_extobj>,516,516,0.000503979,0.000503979,0.00018798060671272615
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,246,supported_float_dtypes,152,152,0.000502209,0.001138969,0.00018732040921663696
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,297,cumulative_sum,100,100,0.000498428,0.004130273,0.0001859101229269685
+original,2,~,0,<built-in method builtins.sorted>,722,722,0.000498121,0.000498121,0.00018579561409572595
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,404,_check_method_params,51,51,0.000495276,0.0008406720000000001,0.0001847344491938199
+original,2,/usr/lib/python3.13/contextlib.py,303,helper,458,458,0.000495057,0.0015003780000000001,0.00018465276374091396
+original,2,/usr/lib/python3.13/uuid.py,710,uuid4,51,51,0.000491615,0.0014251440000000002,0.00018336892205642868
+original,2,~,0,<method 'searchsorted' of 'numpy.ndarray' objects>,50,50,0.00048814200000000006,0.00048814200000000006,0.00018207351759093847
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,83,<genexpr>,151,151,0.000483216,0.027170483000000002,0.00018023615438995808
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,230,_is_numpy_namespace,2116,2116,0.000477617,0.000477617,0.00017814776694328956
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_unique.py,62,_cached_unique,302,302,0.00047575000000000004,0.029728239000000004,0.00017745138913244295
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,775,_make_test_folds,1,1,0.000475105,0.00231614,0.00017721080868895284
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,447,reshape,301,301,0.000472474,0.001557973,0.00017622946427527453
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,95,delayed,100,100,0.00047184600000000005,0.0016833260000000002,0.00017599522471169033
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,815,predict_proba,50,50,0.000471609,2.0385173350000003,0.00017590682538594279
+original,2,~,0,<built-in method sys.getrecursionlimit>,1225,1225,0.000467261,0.000467261,0.00017428505210176443
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,266,__repr__,50,50,0.000465818,0.0006182760000000001,0.0001737468232956307
+original,2,~,0,<built-in method builtins.callable>,2561,2561,0.00046570600000000003,0.00046570600000000003,0.00017370504808683862
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,486,__contains__,254,254,0.00045616300000000004,0.0008917710000000001,0.00017014557650199175
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2541,_check_pos_label_consistency,50,50,0.00045368800000000005,0.006167251,0.00016922241898627386
+original,2,~,0,<method 'keys' of 'dict' objects>,401,401,0.00044906000000000004,0.00044906000000000004,0.00016749620768011526
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,279,__call__,50,50,0.000448229,2.211532629,0.00016718625055059543
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,484,_validate_params,154,154,0.000447877,0.020105388000000002,0.00016705495703724888
+original,2,~,0,<method 'set' of '_contextvars.ContextVar' objects>,516,516,0.00044387500000000004,0.00044387500000000004,0.0001655622393088032
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,117,split,6,6,0.00044303500000000004,0.0028103330000000004,0.00016524892524286258
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/numpy/_aliases.py,116,astype,503,503,0.00043870700000000004,0.004980407,0.00016363461181739708
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_validation.py,904,_score,50,50,0.00043821200000000005,2.212140149,0.0001634499803142535
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,698,__init__,150,150,0.000437962,0.000437962,0.00016335673208034258
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,680,flatnonzero,50,50,0.00043748500000000004,0.000983956,0.0001631788144500406
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,89,_wrapreduction_any_all,203,203,0.00042138200000000004,0.00136205,0.00015717250920737168
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1930,_reset_run_tracking,51,51,0.000414977,0.00046860300000000005,0.00015478348945457442
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api.py,471,xp_result_type,50,50,0.00041092300000000005,0.0007240100000000001,0.00015327137609347528
+original,2,~,0,<built-in method numpy.arange>,55,55,0.00040856000000000003,0.00040856000000000003,0.00015238999378654943
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,296,__init__,791,791,0.00040220200000000005,0.0005117310000000001,0.00015001850470172743
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,646,_is_xp_namespace,856,856,0.000397548,0.000397548,0.0001482825955792421
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1166,__sklearn_tags__,705,705,0.00038362300000000004,0.00185618,0.00014308866895040498
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,314,wrapped,152,101,0.000375399,0.09739394300000001,0.000140021175047672
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,1118,prune,50,50,0.00037018500000000003,0.000652159,0.00013807638988122626
+original,2,~,0,<method 'endswith' of 'str' objects>,2861,2861,0.00036911800000000004,0.00036911800000000004,0.00013767840641889454
+original,2,<frozen abc>,121,__subclasscheck__,1429,1429,0.000368404,0.001205995,0.00013741208946284501
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,98,is_numpy_array,101,101,0.00036586400000000003,0.000571725,0.00013646468740631027
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,230,_get_output_config,152,152,0.000357368,0.0009266540000000001,0.00013329573942508222
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,916,<genexpr>,100,100,0.000351021,0.00211327,0.0001309283532625523
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,1420,normalize_axis_tuple,106,106,0.00035016800000000004,0.001038534,0.00013061019028844833
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,190,supported_outputs,152,152,0.00034947900000000003,0.00034947900000000003,0.0001303531981557899
+original,2,~,0,<method 'values' of 'mappingproxy' objects>,925,925,0.000347812,0.000347812,0.00012973141893207198
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,464,__exit__,505,505,0.00034148,0.000870448,0.00012736962766357672
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,214,size,50,50,0.000337762,0.000382619,0.0001259828399288538
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,665,finfo,459,459,0.00033572,0.000627037,0.00012522118835426956
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,166,check_format,50,50,0.000329409,0.001050895,0.0001228672299374228
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,1002,toarray,50,50,0.000327384,0.001179519,0.0001221119192427445
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,589,__init__,208,208,0.000326692,0.0005660250000000001,0.00012185380813127914
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,445,check_consistent_length,154,154,0.000323956,0.002425238,0.00012083329945935826
+original,2,/usr/lib/python3.13/re/__init__.py,287,compile,500,500,0.000320976,0.0013858140000000002,0.00011972178051114031
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_bunch.py,36,__getitem__,163,163,0.000319005,0.000379854,0.00011898661143498679
+original,2,~,0,<built-in method builtins.issubclass>,1072,1072,0.00031823,0.00031823,0.000118697541909863
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,1525,_get_index_dtype,50,50,0.000313816,0.002826242,0.00011705115109193215
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,1009,__init__,51,51,0.000312053,0.0005854580000000001,0.00011639356454639247
+original,2,~,0,<method 'wrap' of 'numpy._core._multiarray_umath._array_converter' objects>,452,452,0.000308433,0.000308433,0.00011504333011936263
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,54,__call__,51,1,0.00030735500000000004,2.667993061,0.00011464124373473886
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,672,_check_estimator_name,1411,1411,0.000306295,0.00039296100000000005,0.00011424587122295661
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,211,reshape,304,304,0.000303964,0.001015597,0.00011337642468997139
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,131,__init__,100,100,0.000301191,0.001013804,0.00011234211527943169
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/metaestimators.py,104,_safe_split,100,100,0.00029799300000000003,0.027653461,0.00011114928387124346
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_unique.py,105,<genexpr>,604,604,0.00029490800000000003,0.030023147000000003,0.00010999860066478295
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_available_if.py,27,_check,150,150,0.000294786,0.000537892,0.00010995309552663442
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,502,is_satisfied_by,355,355,0.000293954,0.0018079510000000001,0.00010964276540417895
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,51,__init__,202,202,0.000293033,0.000293033,0.0001092992389104512
+original,2,<string>,2,__init__,1711,1711,0.00029248400000000003,0.00029248400000000003,0.00010909446578878287
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2269,_check_method_params,151,151,0.00028985400000000003,0.0005281190000000001,0.0001081134943680402
+original,2,<frozen importlib._bootstrap>,1390,_handle_fromlist,253,253,0.00028665200000000003,0.000391369,0.00010691917098810938
+original,2,~,0,<method 'values' of 'dict' objects>,1316,1316,0.000285077,0.000285077,0.0001063317071144707
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,976,_isin,50,50,0.000284661,0.005746506,0.00010617654205324297
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1471,_fit_transform_one,51,51,0.000281981,0.08522615600000001,0.00010517692098571812
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2732,_check_n_features,253,253,0.000281568,0.002125084,0.00010502287490329731
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,927,effective_n_jobs,50,50,0.000276844,0.00155761,0.00010326085627531694
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/shape_base.py,80,atleast_2d,50,50,0.00027409200000000003,0.000379992,0.00010223437971642577
+original,2,~,0,<built-in method numpy.asanyarray>,1531,1531,0.00026970200000000003,0.00026970200000000003,0.00010059694072895036
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_bunch.py,30,__init__,157,157,0.000268204,0.000268204,0.00010003819731135624
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,98,zeros_like,50,50,0.000260397,0.000378444,9.712624146278665e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/disk.py,39,memstr_to_bytes,51,51,0.000259223,0.000259223,9.668834775634105e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,91,_cached_call,50,50,0.00025859,2.055232174,9.645224322807866e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,121,delayed_function,100,100,0.000258464,0.001272268,9.640524611818757e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,382,__init__,101,101,0.00024726,0.00039840300000000003,9.222623326723667e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,499,sort,50,50,0.000245796,0.000525639,9.168017160945443e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2223,_check_response_method,100,100,0.000245341,0.001344441,9.151045982373659e-05
+original,2,/usr/lib/python3.13/threading.py,281,__init__,153,153,0.00024337200000000003,0.00034720700000000004,9.077603673345436e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_metadata_requests.py,174,_raise_for_params,50,50,0.00024276700000000002,0.0011997960000000002,9.055037600738997e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,295,_is_arraylike,200,200,0.000240396,0.0006996830000000001,8.966600975697899e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2633,_check_feature_names,253,253,0.00024010100000000002,0.0007352410000000001,8.955597684096413e-05
+original,2,~,0,<built-in method numpy.empty>,212,212,0.00024000800000000002,0.00024000800000000002,8.952128849794928e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_base.py,17,_average_binary_score,50,50,0.00023599000000000002,0.061872831,8.802260288253329e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2477,any,152,152,0.000235035,0.0012663280000000002,8.766639462899365e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,1411,getmask,463,463,0.000234421,0.000307624,8.743737696650847e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1167,<genexpr>,251,251,0.00023437300000000001,0.0012186340000000001,8.74194733055976e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2879,cumsum,153,153,0.000233479,0.0027038630000000004,8.70860176211322e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2310,_get_feature_names,253,253,0.00023091300000000002,0.00042587100000000003,8.612891774827073e-05
+original,2,/usr/lib/python3.13/inspect.py,2524,<lambda>,402,402,0.000230845,0.00033381400000000004,8.610355422864696e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,303,_is_arraylike_not_scalar,200,200,0.000226726,0.0034397430000000003,8.456719632673097e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,490,configure,50,50,0.000224534,0.00032406000000000004,8.37495958118002e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,444,check_shape,50,50,0.000221978,0.00047317100000000004,8.279622586829516e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,1060,isin,50,50,0.00021987200000000003,0.005293446,8.201070274582974e-05
+original,2,~,0,<built-in method builtins.all>,354,354,0.000217423,0.001487926,8.109724304643855e-05
+original,2,~,0,<built-in method builtins.min>,302,302,0.000207538,0.000207538,7.741020787760156e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,249,get_params,257,257,0.000207464,0.023417154000000003,7.738260640036394e-05
+original,2,~,0,<built-in method builtins.iter>,255,255,0.00020330900000000001,0.00020330900000000001,7.583282075276479e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api.py,75,_asarray,150,150,0.000201444,0.000233584,7.513718892778946e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,654,_max_precision_float_dtype,406,406,0.000201146,0.00044622300000000004,7.502603703296767e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_metadata_requests.py,160,_routing_enabled,254,254,0.000200234,0.000541858,7.46858674756607e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1170,check_X_y,51,51,0.00019948900000000001,0.008775457,7.440798773860623e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,901,_convert_to_numpy,150,150,0.00019604300000000002,0.000367515,7.312265408237838e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,382,__sklearn_clone__,156,52,0.00019395300000000002,0.022924007,7.234309884688326e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,368,is_satisfied_by,256,256,0.00019190300000000002,0.00021209100000000003,7.157846332881387e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,198,__init__,53,53,0.000190322,0.00020641800000000001,7.098876149756134e-05
+original,2,/usr/lib/python3.13/copyreg.py,98,__newobj__,252,252,0.000188524,0.000269638,7.031812019927415e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_chunking.py,81,gen_even_slices,100,100,0.00018849,0.00018849,7.030543843946227e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,138,__init__,50,50,0.00018719,0.00021264000000000002,6.982054762312558e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,851,fit_transform,51,51,0.00018639900000000002,0.08419069900000001,6.95255102110315e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,131,_unpack_tuple,505,505,0.00018504600000000002,0.000260088,6.90208507691057e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,111,_get_config_param,862,862,0.000183732,0.000183732,6.853073805167001e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,75,_is_jax_zero_gradient_array,101,101,0.00018372600000000002,0.000193231,6.852850009405615e-05
+original,2,/usr/lib/python3.13/inspect.py,3290,bind,102,102,0.00018339000000000002,0.0028007120000000003,6.84031744676799e-05
+original,2,~,0,<method 'startswith' of 'str' objects>,1108,1108,0.000179864,0.000179864,6.708800137660057e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,405,check_memory,51,51,0.00017525,0.000760708,6.536701197154099e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,401,full_like,50,50,0.00017484100000000002,0.000187739,6.521445786086277e-05
+original,2,~,0,<method 'sum' of 'numpy.ndarray' objects>,50,50,0.00017299400000000002,0.001970246,6.452553990872904e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,92,full_like,50,50,0.00017099900000000002,0.000394184,6.378141900212005e-05
+original,2,/usr/lib/python3.13/copy.py,253,<genexpr>,504,504,0.000169707,0.0006588750000000001,6.329951212926851e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,268,set_params,51,51,0.000169523,0.015780812,6.32308814291101e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,290,_validate_steps,51,51,0.0001678,0.003243212,6.258821460099617e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/metaestimators.py,87,_validate_names,51,51,0.000164332,0.002969339,6.129467510018416e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_available_if.py,39,__get__,150,150,0.000162074,0.000699966,6.045245705150091e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,596,is_satisfied_by,208,208,0.000160068,0.00037564,5.9704233222599846e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1338,_check_y,51,51,0.000159141,0.0024943630000000003,5.935846877125824e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,99,_handle_zeros_in_scale,51,51,0.000157221,0.0006233720000000001,5.864232233482252e-05
+original,2,/usr/lib/python3.13/inspect.py,399,_has_code_flag,51,51,0.00015690500000000002,0.00036221500000000004,5.8524456567159145e-05
+original,2,~,0,<built-in method time.time>,254,254,0.000152798,0.000152798,5.699257458047087e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_helpers.py,149,is_torch_array,50,50,0.000152132,0.000158441,5.6744161285332235e-05
+original,2,~,0,<method 'rpartition' of 'str' objects>,151,151,0.00015205400000000002,0.00015205400000000002,5.6715067836352036e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1904,ravel,50,50,0.00015174600000000002,0.000221952,5.660018601217381e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_tags.py,132,<lambda>,755,755,0.00015081300000000002,0.00015081300000000002,5.625218360321833e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,494,__new__,460,460,0.000148558,0.000293119,5.5411084533342005e-05
+original,2,/usr/lib/python3.13/inspect.py,3102,parameters,1429,1429,0.000148491,0.000148491,5.538609400665388e-05
+original,2,~,0,<method 'update' of 'dict' objects>,257,257,0.000141971,0.000141971,5.2954180066257615e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3052,max,102,102,0.000140597,0.001152079,5.24416877726833e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,265,_wrap_data_with_container,152,152,0.000140492,0.0010671460000000002,5.2402523514440725e-05
+original,2,~,0,<built-in method builtins.vars>,252,252,0.000140416,0.000140416,5.2374176051331815e-05
+original,2,~,0,<built-in method builtins.max>,101,101,0.00013889700000000002,0.00013889700000000002,5.180759978208919e-05
+original,2,~,0,<built-in method builtins.any>,261,261,0.00013776200000000001,0.000323466,5.13842528001337e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3190,min,102,102,0.000137502,0.001011489,5.128727463686636e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,422,_check_algorithm_metric,51,51,0.00013398000000000001,0.000153165,4.99735935175296e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,438,__init__,505,505,0.000133084,0.000133084,4.9639391847192935e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,43,check,150,150,0.00013167700000000002,0.000243106,4.9114590786742394e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2589,all,51,51,0.00013063000000000001,0.000461387,4.872406718312354e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,109,_store_backend_factory,51,51,0.00012993,0.000221966,4.8462972128173015e-05
+original,2,/usr/lib/python3.13/threading.py,122,RLock,51,51,0.000129304,0.000129304,4.8229478550460125e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,1044,cache,51,51,0.000128744,0.000727857,4.8020602506499706e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_data.py,21,__init__,50,50,0.00012687900000000002,0.00033951900000000004,4.732497068152439e-05
+original,2,~,0,<method 'items' of 'mappingproxy' objects>,102,102,0.00012483200000000001,0.00012483200000000001,4.656145414226195e-05
+original,2,/usr/lib/python3.13/functools.py,66,wraps,100,100,0.000122717,0.000122717,4.577257408337572e-05
+original,2,/usr/lib/python3.13/inspect.py,302,isclass,457,457,0.000122598,0.00041889200000000003,4.5728187924034136e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,475,issubdtype,102,102,0.000122597,0.000373314,4.572781493109849e-05
+original,2,/usr/lib/python3.13/inspect.py,437,iscoroutinefunction,51,51,0.000118376,0.0005829720000000001,4.4153411749746856e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,24,_with_config_and_warning_filters,100,100,0.000118287,0.00023197700000000002,4.4120215378474574e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,472,<genexpr>,150,150,0.00011769,0.000141201,4.3897538595895344e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2018,nonzero,100,100,0.00011768600000000001,0.0009070980000000001,4.3896046624152775e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1439,check_random_state,1,1,0.000117585,0.000191974,4.3858374337652766e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/shape_base.py,216,_vhstack_dispatcher,50,50,0.00011652,0.00026481000000000003,4.346113686119233e-05
+original,2,~,0,<method 'intersection' of 'set' objects>,101,101,0.00011649300000000001,0.00011649300000000001,4.345106605192996e-05
+original,2,<frozen importlib._bootstrap>,645,parent,151,151,0.000116447,0.00026850100000000004,4.343390837689035e-05
+original,2,~,0,<built-in method posix.urandom>,52,52,0.00011614100000000001,0.00011614100000000001,4.3319772538583414e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,221,fit,51,51,0.00011565900000000001,0.269633243,4.3139989943603194e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,300,is_satisfied_by,419,419,0.00011434900000000001,0.00024097000000000002,4.265136919791008e-05
+original,2,~,0,<built-in method _functools.reduce>,100,100,0.000113597,0.000125307,4.237087851030609e-05
+original,2,~,0,<method 'pop' of 'dict' objects>,405,405,0.00011359500000000001,0.00011359500000000001,4.237013252443481e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,1512,_process_toarray_args,50,50,0.00011179000000000001,0.000285669,4.16968802755981e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,530,is_satisfied_by,200,200,0.00010945300000000001,0.003549196,4.082519578499901e-05
+original,2,/usr/lib/python3.13/functools.py,440,_unwrap_partialmethod,51,51,0.000108503,0.00014671900000000002,4.047085249613759e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1230,__sklearn_is_fitted__,50,50,0.000108351,0.0011227210000000001,4.041415756991976e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/multiclass.py,201,check_classification_targets,51,51,0.00010675100000000001,0.009793257000000001,3.981736887289e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,185,assert_all_finite,100,100,0.00010553500000000001,0.0030513740000000004,3.9363809463147385e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2333,_sum_dispatcher,708,708,0.000105056,0.000105056,3.91851458469741e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,254,_get_pos_label,50,50,0.00010283400000000001,0.0038577430000000003,3.835635554397402e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,325,__call__,51,51,0.000100983,0.08532713900000001,3.7665945620097714e-05
+original,2,~,0,<method 'ravel' of 'numpy.ndarray' objects>,201,201,9.978700000000001e-05,9.978700000000001e-05,3.7219846069067966e-05
+original,2,~,0,<built-in method builtins.repr>,50,50,9.952700000000001e-05,0.000717803,3.7122867905800635e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,147,zeros,51,51,9.788200000000001e-05,0.000282649,3.650929452666691e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,521,nonzero,50,50,9.4401e-05,0.0006969340000000001,3.521090611769154e-05
+original,2,/usr/lib/python3.13/uuid.py,337,hex,51,51,9.3689e-05,9.3689e-05,3.494533514751329e-05
+original,2,/mnt/data/profiling_work/bank-churn-final-project-v3/optimization/profile_knn.py,26,run_search,1,1,9.236800000000001e-05,2.682654405,3.445261147952809e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,365,nnz,200,200,9.2057e-05,0.00017752700000000002,3.4336610676542935e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,293,issubclass_,204,204,9.0473e-05,0.000235695,3.374578986648347e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,899,fit,51,51,8.936400000000001e-05,0.063044188,3.333214070085472e-05
+original,2,~,0,<method 'max' of 'numpy.ndarray' objects>,100,100,8.9203e-05,0.000409248,3.3272088838216097e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,130,get_active_backend,50,50,8.908200000000001e-05,0.001256456,3.322695669300322e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/shape_base.py,208,_arrays_for_stack_dispatcher,50,50,8.7903e-05,0.00014829,3.2787198021879415e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,127,_check_array_api_dispatch,456,456,8.7223e-05,8.7223e-05,3.2533562825641766e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,118,_getnnz,200,200,8.547e-05,8.547e-05,3.187970620945854e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,722,max,100,100,8.4493e-05,8.4493e-05,3.151529211133474e-05
+original,2,/usr/lib/python3.13/warnings.py,202,resetwarnings,100,100,8.3225e-05,9.2528e-05,3.104233706893866e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,358,iterable,51,51,8.3047e-05,9.7565e-05,3.097594432639409e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,709,min,50,50,8.292400000000001e-05,8.292400000000001e-05,3.093006619530993e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1446,searchsorted,50,50,8.261000000000001e-05,0.000639607,3.081294641351784e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,1469,<genexpr>,212,212,8.2605e-05,0.000119412,3.081108144883962e-05
+original,2,~,0,<built-in method __new__ of type object at 0xa01020>,252,252,8.111400000000001e-05,8.111400000000001e-05,3.0254948981795017e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,135,with_config_and_warning_filters,100,100,8.0982e-05,8.0982e-05,3.020571391429006e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,319,_warn_overlap,50,50,8.018600000000001e-05,0.00013521100000000002,2.9908811537517754e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,597,<genexpr>,208,208,7.768400000000001e-05,0.000145721,2.8975583212537468e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,472,inner,11,11,7.7278e-05,0.000113078,2.882414808066616e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,206,_reshape_dispatcher,304,304,7.715200000000001e-05,7.715200000000001e-05,2.8777150970775072e-05
+original,2,~,0,<built-in method numpy.lib.array_utils.normalize_axis_index>,315,315,7.705300000000001e-05,7.705300000000001e-05,2.8740224670146354e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,968,sort,51,51,7.6696e-05,0.000312372,2.8607066192121583e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1183,is_classifier,102,102,7.512400000000001e-05,0.0034819160000000003,2.8020721297289847e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,385,_final_estimator,252,252,7.4802e-05,7.4802e-05,2.790061757201261e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,139,_unique_dispatcher,505,505,7.2082e-05,7.2082e-05,2.6886076787062013e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/logger.py,67,__init__,102,102,7.2069e-05,7.2069e-05,2.688122787889865e-05
+original,2,~,0,<method 'copy' of 'numpy.ndarray' objects>,51,51,7.140400000000001e-05,7.140400000000001e-05,2.6633187576695656e-05
+original,2,~,0,<method 'min' of 'numpy.ndarray' objects>,100,100,6.873300000000001e-05,0.000254304,2.5636923445591597e-05
+original,2,/usr/lib/python3.13/inspect.py,2811,default,1007,1007,6.867100000000001e-05,6.867100000000001e-05,2.5613797883581694e-05
+original,2,/usr/lib/python3.13/inspect.py,422,_has_coroutine_mark,51,51,6.7878e-05,0.00010238100000000001,2.5318014485616317e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_util.py,154,_prune_array,100,100,6.6112e-05,6.6112e-05,2.465930896126972e-05
+original,2,~,0,<built-in method _operator.lt>,203,203,6.448100000000001e-05,6.448100000000001e-05,2.4050957483235007e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,1121,_store,3,3,6.399300000000001e-05,0.0005144220000000001,2.386893693064093e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,310,is_satisfied_by,404,404,6.241000000000001e-05,6.241000000000001e-05,2.327848911351711e-05
+original,2,~,0,<built-in method _operator.ge>,203,203,6.1364e-05,6.1364e-05,2.2888338502833902e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,49,_sum,50,50,6.115000000000001e-05,0.001797252,2.2808518014606175e-05
+original,2,~,0,<method 'partition' of 'str' objects>,102,102,5.9419e-05,5.9419e-05,2.21628672430071e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,98,_shape_as_2d,150,150,5.7344000000000005e-05,7.2589e-05,2.138890690154663e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1129,argsort,51,51,5.7264000000000006e-05,0.0029751540000000003,2.1359067466695144e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1569,print_progress,151,151,5.7096000000000004e-05,5.7096000000000004e-05,2.1296404653507016e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_metadata_requests.py,140,_routing_repr,50,50,5.3561000000000004e-05,0.0008050290000000001,1.997787462600689e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,157,configure,51,51,5.3453000000000005e-05,6.308500000000001e-05,1.993759138895738e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1214,is_regressor,50,50,5.3323000000000004e-05,0.004297093,1.988910230732371e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,916,fit,1,1,5.3056e-05,2.682048597,1.978951319350687e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,41,_amax,100,100,5.1361000000000005e-05,0.00032004500000000003,1.9157290167590967e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,74,_get_weights,50,50,4.8542000000000004e-05,4.8542000000000004e-05,1.8105823082011656e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,922,<genexpr>,150,150,4.7202e-05,4.7202e-05,1.760601254824923e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,106,_get_func_repr_or_name,50,50,4.6561000000000004e-05,0.00011287200000000001,1.7366924076501685e-05
+original,2,~,0,<built-in method from_bytes>,52,52,4.6322e-05,4.6322e-05,1.7277778764882863e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api_override.py,69,array_namespace,53,53,4.6318000000000006e-05,4.6318000000000006e-05,1.727628679314029e-05
+original,2,~,0,<built-in method math.prod>,54,54,4.5929e-05,4.5929e-05,1.7131192541174928e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1543,_get_batch_size,51,51,4.4355000000000005e-05,5.4127000000000005e-05,1.6544101660471903e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,188,concatenate,353,353,4.4188000000000005e-05,4.4188000000000005e-05,1.648181184021942e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,372,isshape,50,50,4.3712000000000004e-05,5.0898000000000006e-05,1.6304267202853067e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_user_interface.py,35,_print_elapsed_time,204,204,4.2569000000000005e-05,4.2569000000000005e-05,1.5877936277412432e-05
+original,2,~,0,<built-in method _operator.index>,206,206,4.0604e-05,4.0604e-05,1.5145005158872756e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,886,_reset,51,51,3.987e-05,5.581500000000001e-05,1.4871228344110354e-05
+original,2,/usr/lib/python3.13/functools.py,435,_unwrap_partial,153,153,3.7979000000000003e-05,4.8629000000000005e-05,1.4165898702808306e-05
+original,2,/usr/lib/python3.13/inspect.py,306,ismethod,102,102,3.6920000000000006e-05,4.4824e-05,1.3770899183961734e-05
+original,2,/usr/lib/python3.13/multiprocessing/context.py,237,get_context,51,51,3.6352e-05,3.6352e-05,1.3559039196516165e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,45,_amin,100,100,3.5707e-05,0.00018557100000000002,1.3318458753026044e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py,252,nanmin,1,1,3.5383e-05,4.5227000000000006e-05,1.3197609041877517e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,276,_routing_repr,50,50,3.3665000000000004e-05,0.000751468,1.2556807178441813e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,986,evaluate_candidates,1,1,3.3272e-05,2.6716817940000004,1.2410220954733878e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,1106,copyto,205,205,3.2859000000000005e-05,3.2859000000000005e-05,1.2256174872313071e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/stats/_stats_py.py,10038,_rankdata,1,1,3.2186e-05,0.000151184,1.2005150626624927e-05
+original,2,~,0,<method 'count' of 'list' objects>,51,51,3.211e-05,3.211e-05,1.1976803163516014e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_index_tricks_impl.py,792,__getitem__,200,200,3.1364e-05,3.1364e-05,1.1698550433525886e-05
+original,2,/usr/lib/python3.13/queue.py,264,_init,51,51,3.1024e-05,3.1024e-05,1.1571732835407061e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,603,_get_response_method_name,50,50,2.9735000000000002e-05,2.9735000000000002e-05,1.1090944941362463e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,1387,_diff_dispatcher,201,201,2.9709000000000003e-05,2.9709000000000003e-05,1.108124712503573e-05
+original,2,/usr/lib/python3.13/typing.py,2371,cast,256,256,2.8904000000000003e-05,2.8904000000000003e-05,1.078098781184263e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,649,effective_n_jobs,51,51,2.8637e-05,3.6138000000000005e-05,1.0681398698025788e-05
+original,2,~,0,<method 'add' of 'set' objects>,101,101,2.8356e-05,2.8356e-05,1.0576587683109936e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2472,_any_dispatcher,152,152,2.7927000000000002e-05,2.7927000000000002e-05,1.0416573713718832e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,35,_adjusted_metric,50,50,2.7510000000000003e-05,2.7510000000000003e-05,1.0261035659555452e-05
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2875,_cumsum_dispatcher,153,153,2.5981e-05,2.5981e-05,9.690729460956385e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,117,_mean,6,6,2.5920000000000003e-05,5.4131e-05,9.667976891882126e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,115,empty_like,200,200,2.5316000000000003e-05,2.5316000000000003e-05,9.442689158753392e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,845,_iter_test_masks,6,6,2.4167e-05,0.0023403070000000002,9.014120275698894e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,390,_yield_masked_array_for_each_param,2,2,2.3957e-05,0.000123213,8.935791759213737e-06
+original,2,~,0,<function Bunch.__getitem__ at 0x7fba19278720>,163,163,2.3837000000000002e-05,2.3837000000000002e-05,8.891032606936506e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_csr.py,137,_swap,200,200,2.3678000000000003e-05,2.3678000000000003e-05,8.831726730169173e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,735,__init__,51,51,2.3115e-05,2.3115e-05,8.621731707401826e-06
+original,2,<string>,7,__eq__,51,51,2.2716e-05,2.2716e-05,8.47290752608003e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,477,<genexpr>,150,150,2.2228e-05,2.2228e-05,8.290886973485953e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_data.py,24,dtype,50,50,2.1626000000000003e-05,2.1626000000000003e-05,8.066345226228506e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_validation.py,2463,_aggregate_score_dicts,1,1,2.1414000000000002e-05,3.6094000000000004e-05,7.987270723872061e-06
+original,2,~,0,<method '__exit__' of '_thread.RLock' objects>,51,51,2.1004e-05,2.1004e-05,7.834343620258185e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,311,effective_n_jobs,50,50,1.9995e-05,1.9995e-05,7.457993748193793e-06
+original,2,/usr/lib/python3.13/contextlib.py,444,__init__,51,51,1.9656000000000003e-05,1.9656000000000003e-05,7.3315491430106126e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,397,_log_message,102,102,1.9647e-05,1.9647e-05,7.328192206589819e-06
+original,2,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,1,1.8938e-05,1.8938e-05,7.063740215218507e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1354,_name_estimators,1,1,1.8357e-05,2.1872e-05,6.8470313196095745e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,433,_get_metadata_for_step,102,102,1.8127e-05,1.8127e-05,6.761242944411547e-06
+original,2,~,0,<method 'join' of 'str' objects>,50,50,1.7331e-05,1.7331e-05,6.464340567639241e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,1418,may_share_memory,101,101,1.7176e-05,1.7176e-05,6.4065266626144825e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1147,classes_,50,50,1.6431000000000002e-05,1.6431000000000002e-05,6.128646925560001e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py,340,_broadcast_to,1,1,1.6324e-05,1.9789e-05,6.088736681446135e-06
+original,2,/usr/lib/python3.13/inspect.py,2901,__init__,102,102,1.6324e-05,1.6324e-05,6.088736681446135e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,344,__len__,51,51,1.6241000000000003e-05,2.239e-05,6.057778267787717e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,322,__init__,51,51,1.6141e-05,1.6141e-05,6.020478974223356e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,401,__init__,53,53,1.6096e-05,1.6096e-05,6.003694292119393e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,434,average,6,6,1.5993e-05,9.792500000000001e-05,5.9652760197481035e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3047,_max_dispatcher,102,102,1.5954e-05,1.5954e-05,5.9507292952580025e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,881,__init__,53,53,1.5844e-05,1.5844e-05,5.909700072337206e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,1111,_format_results,1,1,1.5733e-05,0.0006914540000000001,5.868297856480767e-06
+original,2,~,0,<built-in method _operator.le>,51,51,1.5664e-05,1.5664e-05,5.842561343921359e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3185,_min_dispatcher,102,102,1.5659e-05,1.5659e-05,5.84069637924314e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/stats/_stats_py.py,9903,rankdata,1,1,1.5124000000000001e-05,0.00022574500000000001,5.6411451586738145e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/_internal.py,33,wrapped_f,10,10,1.5104000000000001e-05,5.8036000000000005e-05,5.633685299960943e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_type_check_impl.py,373,nan_to_num,1,1,1.5103000000000001e-05,3.6264000000000004e-05,5.633312307025299e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,3422,__setitem__,10,10,1.4672000000000001e-05,2.6608e-05,5.472552351762907e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,263,_flip_dispatcher,100,100,1.3797e-05,1.3797e-05,5.146183533074756e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,216,__init__,53,53,1.3607e-05,1.3607e-05,5.075314875302472e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,588,can_cast,100,100,1.3393e-05,1.3393e-05,4.995494387074742e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2014,_nonzero_dispatcher,100,100,1.2508000000000001e-05,1.2508000000000001e-05,4.6653956390301554e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,2883,__new__,1,1,1.2218e-05,4.9733000000000006e-05,4.557227687693511e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2259,<lambda>,50,50,1.1710000000000001e-05,1.1710000000000001e-05,4.367747276386563e-06
+original,2,/usr/lib/python3.13/contextlib.py,450,__exit__,51,51,1.1462000000000001e-05,1.1462000000000001e-05,4.275245028346949e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,734,__init__,1,1,1.1238000000000002e-05,0.000102682,4.191694610762783e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_matrix.py,65,get_shape,50,50,1.1052e-05,1.1052e-05,4.122317924733073e-06
+original,2,/mnt/data/profiling_work/bank-churn-final-project-v3/optimization/search.py,31,search,1,1,1.0975e-05,2.682515828,4.093597468688516e-06
+original,2,~,0,<method 'repeat' of 'numpy.ndarray' objects>,3,3,1.0265e-05,1.0265e-05,3.82877248438156e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_extra/_delegation.py,116,nan_to_num,1,1,1.0124e-05,6.1701e-05,3.7761804804558116e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,284,effective_n_jobs,52,52,1.0083e-05,1.0083e-05,3.760887770094424e-06
+original,2,/usr/lib/python3.13/contextlib.py,786,__init__,51,51,9.92e-06,9.92e-06,3.7000899215845172e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,850,split,1,1,9.885000000000001e-06,9.253700000000001e-05,3.6870351688369915e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,75,_count_reduce_items,6,6,9.853e-06,1.1317e-05,3.675099394896396e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_csr.py,55,tocsr,50,50,9.819e-06,9.819e-06,3.6624176350845136e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,177,compute_batch_size,51,51,9.772e-06,9.772e-06,3.6448869671092646e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,150,__iter__,11,11,9.614e-06,1.0485e-05,3.5859540832775753e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,3051,__array_finalize__,1,1,9.045e-06,2.3505000000000003e-05,3.3737211028963668e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py,34,_make_along_axis_idx,2,2,8.984e-06,1.6504e-05,3.350968533822107e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1442,_searchsorted_dispatcher,50,50,8.938e-06,8.938e-06,3.3338108587825013e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,241,_ones_like_dispatcher,50,50,8.854e-06,8.854e-06,3.302479452188439e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2584,_all_dispatcher,51,51,8.805000000000001e-06,8.805000000000001e-06,3.284202798341903e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,676,_flatnonzero_dispatcher,50,50,8.217000000000001e-06,8.217000000000001e-06,3.0648829521834657e-06
+original,2,~,0,<built-in method _operator.gt>,51,51,8.152000000000001e-06,8.152000000000001e-06,3.0406384113666317e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,1055,_isin_dispatcher,50,50,7.938000000000001e-06,7.938000000000001e-06,2.960817923138901e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1900,_ravel_dispatcher,50,50,7.446e-06,7.446e-06,2.7773053988022494e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/shape_base.py,76,_atleast_2d_dispatcher,50,50,7.411000000000001e-06,7.411000000000001e-06,2.7642506460547237e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_ufunclike_impl.py,70,isposinf,1,1,7.411000000000001e-06,7.411000000000001e-06,2.7642506460547237e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,964,_sort_dispatcher,51,51,7.370000000000001e-06,7.370000000000001e-06,2.748957935693336e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,890,_get_routed_params_for_fit,1,1,7.340000000000001e-06,1.4762e-05,2.7377681476240283e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,391,where,50,50,7.182000000000001e-06,7.182000000000001e-06,2.6788352637923394e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_util.py,841,_contains_nan,1,1,7.131000000000001e-06,2.2192e-05,2.6598126240745156e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,3026,_update_from,1,1,7.109e-06,1.0806000000000001e-05,2.651606779490356e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,111,__init__,1,1,6.990000000000001e-06,0.000670784,2.607220620148768e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,92,_zeros_like_dispatcher,50,50,6.887e-06,6.887e-06,2.5688023477774767e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1125,_argsort_dispatcher,51,51,6.701000000000001e-06,6.701000000000001e-06,2.4994256617477674e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,1610,_run_search,1,1,6.62e-06,2.672359198,2.4692132339606354e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,394,_full_like_dispatcher,50,50,6.571e-06,6.571e-06,2.450936580114099e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,171,ones,2,2,6.421e-06,8.243e-06,2.394987639767559e-06
+original,2,/usr/lib/python3.13/contextlib.py,447,__enter__,51,51,6.362e-06,6.362e-06,2.3729810565645867e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,610,configure,1,1,6.1790000000000005e-06,1.9449e-05,2.304723349341808e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_helpers.py,923,size,4,4,6.141e-06,9.184e-06,2.290549617787351e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,698,result_type,50,50,6.092e-06,6.092e-06,2.2722729639408144e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_validation.py,458,_warn_or_raise_about_fit_failures,1,1,5.8580000000000005e-06,5.8580000000000005e-06,2.184992617000212e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_type_check_impl.py,363,_getmaxmin,1,1,5.7390000000000004e-06,9.294000000000001e-06,2.1406064576586235e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/stats/_stats_py.py,10024,_order_ranks,1,1,5.679e-06,1.8418000000000002e-05,2.1182268815200074e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,420,get_scorer,1,1,5.589e-06,6.8191e-05,2.0846575173120834e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,1583,__init__,1,1,5.207e-06,7.641e-06,1.942174215896228e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,378,split,6,6,5.1870000000000005e-06,0.002837693,1.934714357183356e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,490,indexable,3,3,5.1700000000000005e-06,5.7506e-05,1.928373477277415e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,170,__len__,1,1,5.107e-06,1.2608e-05,1.904874922331868e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,174,<genexpr>,2,2,4.908e-06,6.419000000000001e-06,1.8306493281387915e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/numpy/_aliases.py,70,asarray,3,3,4.877e-06,1.2989e-05,1.8190865471338398e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,470,_make_indexable,8,8,4.806e-06,1.428e-05,1.7926040487031441e-06
+original,2,/mnt/data/profiling_work/bank-churn-final-project-v3/src/churn/functions.py,142,_cv,1,1,4.3870000000000005e-06,1.6255e-05,1.6363200086684757e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py,61,take_along_axis,1,1,4.337e-06,1.4862000000000001e-05,1.6176703618862954e-06
+original,2,~,0,<method 'view' of 'numpy.ndarray' objects>,11,11,4.328e-06,2.7833000000000003e-05,1.614313425465503e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api.py,461,xp_swapaxes,2,2,4.277e-06,1.6074000000000002e-05,1.5952907857476793e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_bunch.py,55,__getattr__,10,10,4.238e-06,1.9511e-05,1.580744061257579e-06
+original,2,~,0,<method 'mean' of 'numpy.ndarray' objects>,6,6,4.097e-06,5.8228000000000006e-05,1.5281520573318312e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_aliases.py,443,permute_dims,2,2,3.946e-06,9.504e-06,1.4718301240496476e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_aliases.py,448,reshape,3,3,3.8860000000000006e-06,1.1136000000000001e-05,1.4494505479110317e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/numpy/_aliases.py,125,take_along_axis,1,1,3.8860000000000006e-06,1.8878e-05,1.4494505479110317e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,838,_get_scorers,1,1,3.784e-06,0.00019078200000000002,1.4114052684753843e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,772,__init__,1,1,3.756e-06,1.1868e-05,1.4009614662773637e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_helpers.py,683,_check_device,7,7,3.7460000000000002e-06,4.877e-06,1.3972315369209277e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,613,__init__,1,1,3.637e-06,7.992e-06,1.3565753069357752e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1224,feature_names_in_,1,1,3.626e-06,3.626e-06,1.3524723846436954e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1378,make_pipeline,1,1,3.6060000000000003e-06,2.5758000000000003e-05,1.3450125259308236e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,3772,_get_data,10,10,3.394e-06,5.81e-06,1.2659380235743802e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,698,is_satisfied_by,3,3,3.085e-06,9.945e-06,1.1506832064605076e-06
+original,2,~,0,<method 'any' of 'numpy.generic' objects>,1,1,2.954e-06,5.458e-06,1.1018211318911958e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1370,__exit__,1,1,2.8440000000000002e-06,7.04e-06,1.0607919089703999e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,823,_select_best_index,1,1,2.773e-06,5.618e-06,1.0343094105397042e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1403,_terminate_and_reset,1,1,2.694e-06,4.196e-06,1.0048429686238598e-06
+original,2,~,0,<method 'argmin' of 'numpy.ndarray' objects>,1,1,2.684e-06,2.684e-06,1.0011130392674238e-06
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,267,in_main_thread,1,1,2.644e-06,5.0970000000000005e-06,9.861933218416797e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,447,_check_params,2,2,2.5340000000000002e-06,5.208e-06,9.451640989208838e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,346,__init__,1,1,2.504e-06,8.112000000000001e-06,9.339743108515758e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,462,__init__,1,1,2.4340000000000003e-06,2.4340000000000003e-06,9.078648053565237e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1364,__enter__,1,1,2.4230000000000003e-06,3.2838e-05,9.037618830644442e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,438,__init__,2,2,2.342e-06,8.532e-06,8.735494552773125e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,699,<genexpr>,7,7,2.334e-06,4.667e-06,8.705655117921636e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_ufunclike_impl.py,140,isneginf,1,1,2.324e-06,2.324e-06,8.668355824357276e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_aliases.py,468,argsort,1,1,2.243e-06,6.479e-06,8.36623154648596e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_aliases.py,25,arange,2,2,2.204e-06,7.191e-06,8.220764301584955e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py,189,put_along_axis,1,1,2.184e-06,8.623e-06,8.146165714456236e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,1363,_replace_dtype_fields,1,1,2.173e-06,3.2950000000000002e-06,8.10513649153544e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api.py,453,xp_ravel,1,1,2.143e-06,1.0085000000000001e-05,7.993238610842359e-07
+original,2,/usr/lib/python3.13/random.py,893,getrandbits,1,1,2.122e-06,3.024e-06,7.914910094357204e-07
+original,2,/usr/lib/python3.13/threading.py,1429,current_thread,1,1,2.053e-06,2.3030000000000002e-06,7.657544968763118e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py,367,broadcast_to,1,1,2.0440000000000003e-06,2.1833000000000003e-05,7.623975604555195e-07
+original,2,~,0,<method 'all' of 'numpy.ndarray' objects>,1,1,2.0330000000000003e-06,4.767e-06,7.582946381634399e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,743,is_satisfied_by,1,1,2.013e-06,1.0806000000000001e-05,7.508347794505679e-07
+original,2,~,0,<method 'view' of 'numpy.generic' objects>,1,1,1.8930000000000001e-06,1.8930000000000001e-06,7.060756271733359e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,2690,check_cv,1,1,1.844e-06,3.3250000000000004e-06,6.877989733267994e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,744,<genexpr>,2,2,1.8120000000000002e-06,8.262e-06,6.758631993862042e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_scorer.py,878,check_scoring,1,1,1.793e-06,7.2167e-05,6.687763336089757e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_aliases.py,123,ones,1,1,1.7020000000000002e-06,6.199e-06,6.348339764654081e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,1398,_effective_n_jobs,1,1,1.632e-06,2.0830000000000002e-06,6.08724470970356e-07
+original,2,~,0,<built-in method math.isnan>,4,4,1.511e-06,1.511e-06,5.635923257574804e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,3493,dtype,2,2,1.511e-06,1.511e-06,5.635923257574804e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_validation.py,449,_normalize_score_results,1,1,1.432e-06,1.6620000000000001e-06,5.341258838416359e-07
+original,2,/usr/lib/python3.13/multiprocessing/process.py,198,daemon,1,1,1.2220000000000001e-06,1.5830000000000001e-06,4.557973673564799e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_aliases.py,40,empty,1,1,1.181e-06,2.4230000000000003e-06,4.405046569950922e-07
+original,2,~,0,<method 'transpose' of 'numpy.ndarray' objects>,2,2,1.162e-06,1.162e-06,4.334177912178638e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,1377,make_mask_descr,1,1,1.1320000000000001e-06,4.427e-06,4.222280031485558e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,1331,_replace_dtype_fields_recursive,1,1,1.122e-06,1.122e-06,4.184980737921198e-07
+original,2,~,0,<built-in method builtins.sum>,1,1,1.082e-06,7.501000000000001e-06,4.0357835636637577e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,629,transpose,2,2,1.0220000000000001e-06,5.2380000000000005e-06,3.8119878022775977e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,429,_average_dispatcher,6,6,9.93e-07,9.93e-07,3.703819850940953e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,621,is_satisfied_by,1,1,9.61e-07,1.0536e-05,3.584462111535001e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,688,__init__,1,1,9.22e-07,1.312e-06,3.438994866633997e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,462,repeat,1,1,8.820000000000001e-07,3.756e-06,3.2897976923765567e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_search.py,175,<genexpr>,2,2,8.81e-07,1.091e-06,3.2860677630201207e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,3509,shape,2,2,8.81e-07,8.81e-07,3.2860677630201207e-07
+original,2,/usr/lib/python3.13/multiprocessing/process.py,37,current_process,1,1,8.210000000000001e-07,8.210000000000001e-07,3.0622720016339606e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,66,_all,1,1,7.110000000000001e-07,2.734e-06,2.6519797724259996e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,927,bincount,6,6,6.7e-07,6.7e-07,2.4990526688121234e-07
+original,2,~,0,<method 'extend' of 'list' objects>,2,2,6.110000000000001e-07,6.110000000000001e-07,2.2789868367823994e-07
+original,2,~,0,<method 'lower' of 'str' objects>,2,2,6.01e-07,6.01e-07,2.2416875432180392e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,417,is_jax_namespace,1,1,5.51e-07,5.51e-07,2.0551910753962388e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,622,<genexpr>,1,1,5.1e-07,9.083000000000001e-06,1.9022639717823626e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py,24,_maybe_view_as_subclass,1,1,5.01e-07,5.01e-07,1.8686946075744387e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,57,_any,1,1,4.92e-07,2.504e-06,1.8351252433665145e-07
+original,2,~,0,<method '__exit__' of 'numpy.nditer' objects>,1,1,4.900000000000001e-07,4.900000000000001e-07,1.8276653846536427e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py,345,<genexpr>,2,2,4.1000000000000004e-07,4.1000000000000004e-07,1.5292710361387623e-07
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,625,_transpose_dispatcher,2,2,3.2e-07,3.2e-07,1.1935773940595217e-07
+original,2,~,0,<built-in method _thread.get_ident>,1,1,2.5000000000000004e-07,2.5000000000000004e-07,9.324823391090015e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_type_check_impl.py,369,_nan_to_num_dispatcher,1,1,2.5000000000000004e-07,2.5000000000000004e-07,9.324823391090015e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_ufunclike_impl.py,12,_dispatcher,2,2,2.0000000000000002e-07,2.0000000000000002e-07,7.45985871287201e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,174,terminate,1,1,1.8000000000000002e-07,1.8000000000000002e-07,6.71387284158481e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,458,_repeat_dispatcher,1,1,1.8000000000000002e-07,1.8000000000000002e-07,6.71387284158481e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py,185,_put_along_axis_dispatcher,1,1,1.5000000000000002e-07,1.5000000000000002e-07,5.5948940346540086e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,415,get_n_splits,1,1,1.4e-07,1.4e-07,5.2219010990104074e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_nanfunctions_impl.py,247,_nanmin_dispatcher,1,1,1.31e-07,1.31e-07,4.8862074569311664e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_shape_base_impl.py,57,_take_along_axis_dispatcher,1,1,1.3e-07,1.3e-07,4.848908163366807e-08
+original,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_stride_tricks_impl.py,363,_broadcast_to_dispatcher,1,1,1.1e-07,1.1e-07,4.102922292079606e-08
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py,184,compute,5,5,0.192369228,0.193340231,0.5929077085871914
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,467,_fit,6,6,0.005775206000000001,0.008341856,0.017799957881408143
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,725,check_array,836,836,0.005550811,0.024974668000000002,0.017108342456988893
+cached,2,~,0,<built-in method builtins.isinstance>,20233,20233,0.005060993000000001,0.007837491,0.015598657820708288
+cached,2,~,0,<method 'reduce' of 'numpy.ufunc' objects>,677,677,0.004938817000000001,0.004938817000000001,0.015222095035914306
+cached,2,~,0,<method 'argsort' of 'numpy.ndarray' objects>,53,53,0.0047023310000000006,0.0047023310000000006,0.01449321353116059
+cached,2,/usr/lib/python3.13/inspect.py,2383,_signature_from_function,316,316,0.004199366,0.012660529,0.012943008081203923
+cached,2,~,0,<built-in method builtins.hasattr>,15738,15738,0.002890777,0.002890777,0.008909761633531925
+cached,2,/mnt/data/profiling_work/bank-churn-final-project-v3/optimization/search.py,12,cached_knn,1,1,0.00264979,0.32447301500000003,0.00816700744433644
+cached,2,/usr/lib/python3.13/inspect.py,2754,__init__,2202,2202,0.002596775,0.004746091,0.008003608118479864
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/multiclass.py,240,type_of_target,202,202,0.00256504,0.034635654,0.007905796600870539
+cached,2,~,0,<built-in method numpy._core._multiarray_umath._unique_hash>,353,353,0.0022069520000000003,0.0022069520000000003,0.006802121456150562
+cached,2,~,0,<built-in method numpy.array>,2146,2146,0.002109071,0.0029692480000000003,0.006500439113150136
+cached,2,/usr/lib/python3.13/inspect.py,2487,_signature_from_callable,316,316,0.002018272,0.016403123000000002,0.006220584442048539
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,35,get_config,4323,4323,0.0019493230000000002,0.004775424,0.006008074395486527
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,908,_in1d,50,50,0.001872394,0.0032347390000000004,0.005770968920831796
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,844,confusion_matrix_at_thresholds,50,50,0.0018104080000000001,0.031961962000000003,0.005579919772240912
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,103,_assert_all_finite,281,281,0.0017331710000000001,0.006433203,0.0053418650003615505
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/numpy/_aliases.py,89,asarray,1935,1935,0.001623136,0.005305134,0.005002722402594346
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,857,_asarray_with_order,1098,1098,0.001622378,0.0065965500000000005,0.0050003861451389225
+cached,2,~,0,<method 'cumsum' of 'numpy.ndarray' objects>,108,108,0.0014594010000000001,0.0014594010000000001,0.004498069217285915
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_label.py,465,label_binarize,50,50,0.001398287,0.026682216,0.004309707689408922
+cached,2,~,0,<built-in method _abc._abc_instancecheck>,4041,4041,0.001363911,0.0016739980000000001,0.004203756256311767
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,348,_unique1d,356,356,0.0013435480000000002,0.006560344,0.004140994764801489
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,187,wrapper,250,50,0.001248011,0.10533708500000001,0.003846536943536569
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,27,_get_threadlocal_config,4449,4449,0.0012232010000000001,0.0020031380000000002,0.003770069202812215
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,331,get_namespace,3332,3332,0.0012220850000000001,0.0048498280000000005,0.0037666295414398496
+cached,2,/usr/lib/python3.13/inspect.py,3042,__init__,316,316,0.001219128,0.002095956,0.0037575156716566204
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/multiclass.py,129,is_multilabel,202,202,0.0011320030000000001,0.007304735000000001,0.0034889847603059806
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,1147,roc_curve,50,50,0.0011131000000000001,0.036278474000000005,0.0034307231842111608
+cached,2,<frozen abc>,117,__instancecheck__,4041,4041,0.0011041620000000001,0.00277816,0.0034031750718937774
+cached,2,/usr/lib/python3.13/warnings.py,188,_add_filter,1240,1240,0.0010919670000000001,0.0022853500000000002,0.0033655884496393033
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,1391,diff,200,200,0.001086587,0.001210748,0.0033490065695467182
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,371,_num_samples,389,389,0.001077557,0.002952754,0.0033211749009154842
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,385,isdtype,558,558,0.001049019,0.002901883,0.0032332169652124765
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,372,_preprocess_dtype,558,558,0.0010179170000000001,0.0014735610000000002,0.0031373564383277985
+cached,2,/usr/lib/python3.13/warnings.py,170,simplefilter,1240,1240,0.001005842,0.0034075380000000003,0.0031001396721348686
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,293,_remove_non_arrays,506,506,0.0009509140000000001,0.004108121,0.002930844224230502
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,253,unique_values,252,252,0.000942049,0.019194455000000003,0.0029035211076838914
+cached,2,/usr/lib/python3.13/warnings.py,488,__enter__,1240,1240,0.0009066500000000001,0.001120508,0.002794416651662069
+cached,2,~,0,<method 'copy' of 'dict' objects>,4323,4323,0.0008989740000000001,0.0008989740000000001,0.002770758192258597
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/_internal.py,32,wrapped_f,913,913,0.000885048,0.029902305,0.0027278363963163413
+cached,2,~,0,<method 'get' of 'dict' objects>,5712,5712,0.000861554,0.000861554,0.002655424743733593
+cached,2,~,0,<method 'remove' of 'list' objects>,1240,1240,0.0008586650000000001,0.0008586650000000001,0.002646520459051906
+cached,2,/usr/lib/python3.13/enum.py,695,__call__,2202,2202,0.0007989710000000001,0.001205048,0.0024625355612365248
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,264,get_index_dtype,50,50,0.000784801,0.001925232,0.0024188617246357945
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,28,validate_parameter_constraints,63,63,0.0007777320000000001,0.003205077,0.0023970741204769695
+cached,2,/usr/lib/python3.13/inspect.py,764,unwrap,316,316,0.000772675,0.0013590470000000002,0.0023814877696167087
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,660,_check_device,2269,2269,0.0007715490000000001,0.001188208,0.0023780172869058815
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,145,unique,356,356,0.0007312890000000001,0.007510368000000001,0.0022539305782576548
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,1075,transform,11,11,0.0007282570000000001,0.002570087,0.00224458554843596
+cached,2,~,0,<method 'flatten' of 'numpy.ndarray' objects>,356,356,0.0007006390000000001,0.0007006390000000001,0.0021594631758714614
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/extmath.py,1114,_incremental_mean_and_var,6,6,0.000692023,0.004627423,0.002132907510652556
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1361,column_or_1d,251,251,0.0006817020000000001,0.008474423,0.002101096807225871
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,417,get_namespace_and_device,253,253,0.00066834,0.00656122,0.002059913334772875
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,104,make_constraint,668,667,0.000651629,0.001197968,0.0020084077960689376
+cached,2,/usr/lib/python3.13/inspect.py,3089,<genexpr>,2518,2518,0.000645625,0.0008768280000000001,0.0019899026644563207
+cached,2,/usr/lib/python3.13/inspect.py,3148,_bind,50,50,0.0006449590000000001,0.0009419970000000001,0.001987849963314748
+cached,2,/usr/lib/python3.13/warnings.py,509,__exit__,1240,1240,0.000636397,0.000760372,0.0019614607333235377
+cached,2,/usr/lib/python3.13/enum.py,199,__get__,1935,1935,0.000635362,0.0008601770000000001,0.0019582707247927152
+cached,2,~,0,<method 'astype' of 'numpy.ndarray' objects>,278,278,0.0006292870000000001,0.0006292870000000001,0.001939546761677018
+cached,2,~,0,<built-in method builtins.getattr>,2967,2967,0.0006199920000000001,0.0006199920000000001,0.0019108983275765395
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_sparse.py,10,issparse,3000,3000,0.00060444,0.004087454,0.001862964982000354
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,9,is_df_or_series,718,718,0.0006042500000000001,0.001470348,0.0018623793765695752
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,69,_wrapreduction,316,316,0.000587513,0.00466068,0.0018107937023856362
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,488,array_namespace,100,100,0.000555983,0.0011764450000000001,0.001713614022214782
+cached,2,~,0,<method 'sort' of 'numpy.ndarray' objects>,404,404,0.0005308380000000001,0.0005308380000000001,0.0016361137666519488
+cached,2,~,0,<method 'append' of 'list' objects>,3572,3572,0.000520919,0.000520919,0.001605542081031438
+cached,2,~,0,<built-in method builtins.len>,3623,3622,0.000516112,0.000516663,0.001590726263632729
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/integrate/_quadrature.py,21,trapezoid,50,50,0.000508272,0.001392353,0.001566562334278479
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,170,device,253,253,0.000506296,0.0031482710000000002,0.0015604720377983775
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,43,auc,50,50,0.000497274,0.00675797,0.0015326650262379128
+cached,2,~,0,<method 'isidentifier' of 'str' objects>,2202,2202,0.00045825000000000005,0.00045825000000000005,0.0014123878350235958
+cached,2,~,0,<built-in method _warnings._filters_mutated>,3720,3720,0.000456103,0.000456103,0.0014057704936557929
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,467,argsort,50,50,0.000442834,0.0049283190000000004,0.0013648736596504943
+cached,2,~,0,<built-in method numpy.asarray>,1493,1493,0.00044049400000000004,0.00044049400000000004,0.0013576614664503738
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,662,_ensure_no_complex_data,836,836,0.00041614900000000004,0.0007113110000000001,0.0012826269179645048
+cached,2,/usr/lib/python3.13/enum.py,1156,__new__,2202,2202,0.000406077,0.000406077,0.0012515836658655247
+cached,2,/usr/lib/python3.13/inspect.py,176,get_annotations,316,316,0.000401346,0.000722683,0.0012370020906391271
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,51,_wrapfunc,560,560,0.00040012,0.006385111000000001,0.0012332233945436795
+cached,2,~,0,<method 'searchsorted' of 'numpy.ndarray' objects>,50,50,0.0003978,0.0003978,0.0012260728440204832
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,199,_unique_kwargs,252,252,0.000393324,0.013518174,0.001212277212924868
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,154,_single_array_device,359,359,0.00038352600000000003,0.000844897,0.0011820784654997482
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,472,roc_auc_score,50,50,0.00038350900000000003,0.09679569900000001,0.0011820260692243627
+cached,2,~,0,<method 'reshape' of 'numpy.ndarray' objects>,355,355,0.000367495,0.000367495,0.0011326687778112304
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_unique.py,81,cached_unique,202,202,0.00036253900000000005,0.016846617,0.0011173937224694369
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/numpy/_aliases.py,116,astype,278,278,0.00036007400000000005,0.0011268510000000001,0.0011097962625385407
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,1420,normalize_axis_tuple,100,100,0.000359025,0.000500946,0.001106563104133871
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api.py,471,xp_result_type,50,50,0.00035156900000000004,0.000501651,0.0010835827141765643
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,267,flip,100,100,0.000347109,0.000903171,0.0010698363972224884
+cached,2,/usr/lib/python3.13/inspect.py,2962,apply_defaults,50,50,0.00033868500000000003,0.000439934,0.0010438725017020546
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,25,is_pandas_df_or_series,718,718,0.000325821,0.000452681,0.0010042239319044692
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,30,__init__,50,50,0.00032424300000000005,0.004160503,0.0009993603246951572
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2541,_check_pos_label_consistency,50,50,0.000312873,0.005501965,0.0009643164628638024
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,447,reshape,301,301,0.000311367,0.0010881410000000002,0.0009596747692914171
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,720,_is_extension_array_dtype,836,836,0.000303751,0.00045762700000000006,0.0009362012379187173
+cached,2,~,0,<method 'update' of 'set' objects>,839,839,0.000296514,0.000296514,0.0009138958352737293
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,297,cumulative_sum,100,100,0.00029223300000000003,0.002524754,0.0009007012202781244
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2338,sum,203,203,0.00027807,0.004314892,0.000857048958614318
+cached,2,/usr/lib/python3.13/inspect.py,2807,name,2864,2864,0.00027316300000000004,0.00027316300000000004,0.0008419249278309886
+cached,2,/usr/lib/python3.13/inspect.py,3373,signature,316,316,0.00026662800000000004,0.016925567000000002,0.0008217831831460367
+cached,2,/usr/lib/python3.13/warnings.py,462,__init__,1240,1240,0.000265093,0.000265093,0.0008170521076921114
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,117,split,6,6,0.00025793,0.001363407,0.0007949747829517427
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,89,_wrapreduction_any_all,157,157,0.000257833,0.0007633140000000001,0.0007946758159686607
+cached,2,~,0,<method '__contains__' of 'frozenset' objects>,2202,2202,0.000257264,0.000257264,0.0007929220818101698
+cached,2,/usr/lib/python3.13/inspect.py,3094,from_callable,316,316,0.000255816,0.016658939,0.0007884591520008645
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,698,__init__,150,150,0.00025572800000000004,0.00025572800000000004,0.0007881879242223986
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,308,_use_interchange_protocol,389,389,0.00024279100000000001,0.000513058,0.00074831435865404
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,98,zeros_like,50,50,0.000241961,0.00029921500000000003,0.0007457561875616896
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,86,is_polars_df_or_series,718,718,0.00023957900000000002,0.00023957900000000002,0.0007384145447400284
+cached,2,~,0,<built-in method scipy.sparse._sparsetools.csr_todense>,50,50,0.000238292,0.000238292,0.0007344478384799622
+cached,2,/usr/lib/python3.13/inspect.py,386,isfunction,633,633,0.000234385,0.00028381,0.0007224059415428379
+cached,2,/usr/lib/python3.13/enum.py,1337,value,1935,1935,0.000224815,0.000224815,0.0006929099206346528
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_unique.py,62,_cached_unique,202,202,0.00021784700000000002,0.016319526,0.0006714336119942941
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,775,_make_test_folds,1,1,0.000217481,0.0009131020000000001,0.0006703055510065829
+cached,2,~,0,<method 'nonzero' of 'numpy.ndarray' objects>,50,50,0.00021711700000000002,0.00021711700000000002,0.0006691836542865642
+cached,2,~,0,<method 'insert' of 'list' objects>,1240,1240,0.00021644800000000003,0.00021644800000000003,0.0006671217067434528
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,98,is_numpy_array,100,100,0.00021589300000000001,0.00036307600000000005,0.0006654111224588088
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,646,_is_xp_namespace,586,586,0.000214555,0.000214555,0.0006612872273725861
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,166,check_format,50,50,0.000213548,0.0006678410000000001,0.0006581835185894573
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,445,check_consistent_length,103,103,0.00021343300000000001,0.0015410150000000002,0.0006578290731971437
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,521,nonzero,50,50,0.000209652,0.000509793,0.0006461755251246413
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,196,set_num_threads,20,20,0.000204884,0.00025546,0.0006314799109459342
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,230,_is_numpy_namespace,1216,1216,0.00020421500000000002,0.00020421500000000002,0.000629417963402823
+cached,2,~,0,<built-in method _abc._abc_subclasscheck>,436,436,0.00019794500000000002,0.00019794500000000002,0.0006100929841871155
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,92,full_like,50,50,0.00019300100000000002,0.00039524600000000003,0.0005948549144514763
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,63,set_config,126,126,0.000185126,0.00027163700000000003,0.0005705831104126092
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,211,reshape,301,301,0.000181983,0.00074178,0.0005608959637339859
+cached,2,~,0,<built-in method numpy.zeros>,157,157,0.000173854,0.000173854,0.0005358412976981826
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,65,is_pyarrow_data,718,718,0.000173838,0.000173838,0.0005357919835566433
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_base.py,17,_average_binary_score,50,50,0.00017280500000000002,0.053350393,0.0005326081392935133
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,1118,prune,50,50,0.00016915700000000002,0.000376232,0.0005213645150225562
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,845,_iter_test_masks,6,6,0.00016817900000000002,0.0010812810000000001,0.0005183501881209674
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_dataframe.py,45,is_pandas_df,417,417,0.000167212,0.000245635,0.0005153697646916868
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,324,full,10,10,0.000161508,0.0001753,0.0004977892732329316
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,444,check_shape,50,50,0.00016130000000000002,0.00031409,0.0004971481893929209
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/_config.py,233,config_context,126,126,0.00015917900000000002,0.0005107870000000001,0.0004906109835051194
+cached,2,~,0,<built-in method numpy.asanyarray>,1116,1116,0.000158786,0.000158786,0.0004893997049035606
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,1002,toarray,50,50,0.000157524,0.000600136,0.0004855100519896495
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,401,full_like,50,50,0.00015719800000000002,0.00016879200000000002,0.0004845052763557866
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_ranking.py,439,_binary_roc_auc_score,50,50,0.000156085,0.044194873,0.00048107486138496006
+cached,2,/usr/lib/python3.13/contextlib.py,108,__init__,65,65,0.000154377,0.000171051,0.0004758105767756413
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2793,validate_data,28,28,0.000153175,0.003633592,0.00047210585189250246
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,6879,is_masked,353,353,0.00014519400000000002,0.000359463,0.00044750734166593777
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,448,__enter__,135,135,0.00014479800000000002,0.00033215,0.00044628681666284044
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,295,_is_arraylike,200,200,0.000142685,0.00045773900000000003,0.0004397742678458085
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_unique.py,105,<genexpr>,404,404,0.000142418,0.016461944000000003,0.0004389513381088717
+cached,2,~,0,<built-in method builtins.next>,430,430,0.000142177,0.0006539450000000001,0.0004382085438519362
+cached,2,/usr/lib/python3.13/inspect.py,2524,<lambda>,252,252,0.00013971600000000002,0.000192224,0.0004306234124564249
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,1525,_get_index_dtype,50,50,0.000138214,0.002111655,0.00042599404741942447
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,926,partial_fit,6,6,0.00013549000000000002,0.006097859000000001,0.00041759831482236114
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,303,_is_arraylike_not_scalar,200,200,0.000132846,0.000802594,0.00040944915293299417
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,901,_convert_to_numpy,150,150,0.000132797,0.000279176,0.00040929812837453013
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,1964,isscalar,106,106,0.00012952000000000002,0.000230546,0.0003991979757605153
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,654,_max_precision_float_dtype,136,136,0.000129231,0.00021610300000000001,0.0003983072390789619
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_helpers.py,75,_is_jax_zero_gradient_array,100,100,0.00012731100000000001,0.000135746,0.0003923895420942477
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1439,check_random_state,1,1,0.000122092,0.000201479,0.000376303885550902
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,976,_isin,50,50,0.000121281,0.0036649670000000003,0.0003738042750016295
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api.py,75,_asarray,150,150,0.000119717,0.00014800500000000002,0.00036898381766616435
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,131,_unpack_tuple,356,356,0.00011708700000000001,0.000158667,0.00036087780565064435
+cached,2,~,0,<method 'wrap' of 'numpy._core._multiarray_umath._array_converter' objects>,353,353,0.00011524,0.00011524,0.00035518510443670304
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,185,assert_all_finite,100,100,0.00011371900000000001,0.0024684750000000004,0.00035049717885662473
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,209,_get_param_names,14,14,0.000112696,0.00106787,0.00034734415593195666
+cached,2,<frozen abc>,121,__subclasscheck__,436,436,0.00011214200000000001,0.000310087,0.00034563665378115895
+cached,2,~,0,<method 'reset' of '_contextvars.ContextVar' objects>,136,136,0.000111626,0.000111626,0.00034404627271651694
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/ma/core.py,1411,getmask,353,353,0.000110969,0.000214269,0.00034202131077956004
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2477,any,106,106,0.00011083000000000001,0.00063102,0.00034159289417493754
+cached,2,~,0,<method 'items' of 'dict' objects>,603,603,0.000110617,0.000110617,0.00034093639966569574
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,1060,isin,50,50,0.00010963700000000001,0.003394414,0.00033791590849641454
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,475,__sklearn_tags__,62,62,0.0001093,0.000176875,0.0003368772293902433
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1319,wrapper,13,11,0.00010814800000000001,0.017084281,0.0003333266111994148
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,672,_check_estimator_name,836,836,0.000104072,0.00011302000000000001,0.00032076383364228184
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,475,issubdtype,100,100,0.000103585,0.000266657,0.0003192628344591798
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/extmath.py,1059,_safe_accumulator_op,24,24,0.00010334000000000001,0.0035523300000000002,0.00031850771166685955
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3052,max,56,56,0.00010167800000000001,0.000322826,0.0003133852052144663
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,264,__init__,518,518,0.00010054100000000001,0.00010054100000000001,0.00030988081903133083
+cached,2,~,0,<method 'values' of 'dict' objects>,558,558,0.000100456,0.000100456,0.0003096188376544033
+cached,2,~,0,<method 'min' of 'numpy.ndarray' objects>,100,100,0.000100266,0.000297731,0.00030903323222362434
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,499,sort,50,50,9.9332e-05,0.00027706000000000003,0.00030615451921126854
+cached,2,/usr/lib/python3.13/inspect.py,2819,kind,1548,1548,9.8127e-05,9.8127e-05,0.0003024405479265911
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2879,cumsum,108,108,9.707400000000001e-05,0.001681104,0.00029919506098653693
+cached,2,~,0,<method 'set' of '_contextvars.ContextVar' objects>,136,136,9.683700000000001e-05,9.683700000000001e-05,0.00029846459526498625
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,117,_mean,2,2,9.5711e-05,0.000136742,0.000294994112554159
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py,65,valid_metrics,5,5,9.4642e-05,0.00010706000000000001,0.00029169931147256554
+cached,2,~,0,<built-in method numpy._core._multiarray_umath._make_extobj>,136,136,9.2118e-05,9.2118e-05,0.00028392000564474325
+cached,2,~,0,<built-in method builtins.callable>,639,639,9.1298e-05,9.1298e-05,0.00028139265589085486
+cached,2,~,0,<built-in method builtins.issubclass>,304,304,8.9764e-05,8.9764e-05,0.0002766646625707759
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1583,_is_fitted,22,22,8.5674e-05,0.000145224,0.00026405873513979605
+cached,2,~,0,<built-in method builtins.id>,568,568,8.529300000000001e-05,8.529300000000001e-05,0.00026288444214439186
+cached,2,/usr/lib/python3.13/contextlib.py,136,__enter__,65,65,8.3003e-05,0.00031005400000000004,0.0002558263556365816
+cached,2,<frozen importlib._bootstrap>,645,parent,150,150,8.2073e-05,0.000142143,0.0002529599711596106
+cached,2,<frozen importlib._bootstrap>,1390,_handle_fromlist,100,100,7.633600000000001e-05,0.00011272400000000001,0.00023527776928393063
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numerictypes.py,293,issubclass_,200,200,7.480900000000001e-05,0.00015331600000000002,0.00023057135090077507
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,464,__exit__,135,135,7.174e-05,0.00018271500000000001,0.00022111228212677087
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,98,_shape_as_2d,150,150,7.0923e-05,8.488e-05,0.00021859417877442112
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,602,restore_original_limits,5,5,7.0843e-05,0.000329157,0.0002183476080667247
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,530,is_satisfied_by,200,200,6.9991e-05,0.000872585,0.00021572163002975774
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,472,inner,1,1,6.6788e-05,6.904200000000001e-05,0.00020584955532036204
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3190,min,57,57,6.615700000000001e-05,0.000497109,0.0002039047288634065
+cached,2,~,0,<built-in method builtins.min>,202,202,6.593300000000001e-05,6.593300000000001e-05,0.0002032143308818565
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_compressed.py,118,_getnnz,200,200,6.535900000000001e-05,6.535900000000001e-05,0.00020144518605413466
+cached,2,/usr/lib/python3.13/contextlib.py,303,helper,65,65,6.5055e-05,0.000236106,0.00020050821736488823
+cached,2,~,0,<built-in method numpy.lib.array_utils.normalize_axis_index>,302,302,6.3878e-05,6.3878e-05,0.00019688054582790452
+cached,2,~,0,<method 'max' of 'numpy.ndarray' objects>,101,101,6.3064e-05,0.000359114,0.00019437168887709338
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,365,nnz,200,200,6.1092e-05,0.000126451,0.00018829372093237645
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,318,_num_features,28,28,6.09e-05,7.99e-05,0.00018770195123390504
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,1512,_process_toarray_args,50,50,6.0221000000000005e-05,0.000168595,0.0001856091823523316
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,756,kneighbors,5,5,6.013e-05,0.194523351,0.00018532870817232692
+cached,2,~,0,<method 'rpartition' of 'str' objects>,150,150,6.0070000000000006e-05,6.0070000000000006e-05,0.0001851437801415546
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,190,get_num_threads,10,10,6.0070000000000006e-05,8.047000000000001e-05,0.0001851437801415546
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,486,__contains__,23,23,5.9563000000000006e-05,9.6296e-05,0.0001835811382815285
+cached,2,~,0,<method 'pop' of 'dict' objects>,262,262,5.8196e-05,5.8196e-05,0.0001793678613137658
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_ufunc_config.py,438,__init__,135,135,5.8183e-05,5.8183e-05,0.00017932779357376512
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,968,sort,51,51,5.783e-05,0.000207452,0.00017823980032605463
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/array_api_compat/common/_helpers.py,149,is_torch_array,50,50,5.7488e-05,6.2644e-05,0.00017718571055065242
+cached,2,/usr/lib/python3.13/contextlib.py,145,__exit__,65,65,5.5894000000000004e-05,0.000423839,0.0001722727891998011
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,240,get_params,14,14,5.5353000000000003e-05,0.00113892,0.00017060535478900403
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,1469,<genexpr>,200,200,5.4648e-05,8.3127e-05,0.00016843245042742926
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,81,_is_constant_feature,6,6,5.4371000000000005e-05,0.000213136,0.0001675786993520304
+cached,2,~,0,<built-in method sys.getrecursionlimit>,316,316,5.4351e-05,5.4351e-05,0.00016751705667510626
+cached,2,~,0,<method 'copy' of 'numpy.ndarray' objects>,51,51,5.3424e-05,5.3424e-05,0.00016465991859967392
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,119,info,15,15,5.2929e-05,0.000207407,0.00016313426234580228
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,472,<genexpr>,150,150,5.2835000000000005e-05,6.8102e-05,0.00016284454176425898
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,246,supported_float_dtypes,17,17,5.2703e-05,0.00010799,0.00016243770009655988
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2589,all,51,51,5.2226000000000004e-05,0.00029535,0.00016096752225191994
+cached,2,/usr/lib/python3.13/inspect.py,2811,default,800,800,5.1844e-05,5.1844e-05,0.0001597901471226695
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,484,_validate_params,13,13,5.1395000000000005e-05,0.00186399,0.00015840626902572332
+cached,2,~,0,<built-in method builtins.any>,70,70,5.1061000000000005e-05,9.072000000000001e-05,0.00015737683632109073
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1446,searchsorted,50,50,5.0913000000000005e-05,0.0005017740000000001,0.00015692068051185234
+cached,2,/usr/lib/python3.13/inspect.py,3290,bind,50,50,4.8945e-05,0.000990942,0.0001508550411025202
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,493,get_num_threads,5,5,4.678e-05,5.0275e-05,0.00014418222132548566
+cached,2,~,0,<method 'values' of 'mappingproxy' objects>,114,114,4.6345000000000004e-05,4.6345000000000004e-05,0.00014284149310238637
+cached,2,~,0,<built-in method builtins.all>,50,50,4.6089000000000005e-05,8.4017e-05,0.00014205246683775778
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1129,argsort,50,50,4.5982e-05,0.0035633220000000003,0.0001417226785162138
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2633,_check_feature_names,28,28,4.5809e-05,9.048400000000001e-05,0.0001411894693608203
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,368,is_satisfied_by,113,113,4.5548000000000005e-05,5.4078000000000006e-05,0.0001403850324269607
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,139,_unique_dispatcher,356,356,4.4319e-05,4.4319e-05,0.00013659708992997432
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_util.py,154,_prune_array,100,100,4.4044e-05,4.4044e-05,0.00013574950312226786
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,214,size,50,50,4.2810000000000005e-05,6.8465e-05,0.00013194614995605048
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/numpy/_info.py,194,dtypes,17,17,4.2773000000000005e-05,4.2773000000000005e-05,0.0001318321110037409
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,665,finfo,54,54,4.2722e-05,8.010000000000001e-05,0.0001316749221775844
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,589,__init__,19,19,4.2566000000000005e-05,6.904300000000001e-05,0.0001311941092975764
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_base.py,138,__init__,50,50,4.2265e-05,0.00039853100000000004,0.00013026638700986857
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,141,_get_active_backend,5,5,4.2228e-05,9.063300000000001e-05,0.00013015234805755898
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,846,__sklearn_tags__,28,28,4.2194e-05,0.000168834,0.000130047555506788
+cached,2,/usr/lib/python3.13/inspect.py,3102,parameters,416,416,4.2191e-05,4.2191e-05,0.0001300383091052494
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,41,_amax,101,101,4.1346e-05,0.00029605,0.00012743390600520587
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,502,is_satisfied_by,73,73,3.9766000000000005e-05,0.00022151900000000002,0.00012256413452820143
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_data.py,21,__init__,50,50,3.9018000000000005e-05,0.000437549,0.00012025869841123985
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,722,max,100,100,3.7971e-05,3.7971e-05,0.00011703170427426285
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,922,<genexpr>,150,150,3.7928e-05,3.7928e-05,0.00011689917251887602
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_tags.py,250,get_tags,56,56,3.7186e-05,0.000383928,0.00011461222920499166
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,1164,__sklearn_tags__,28,28,3.6729e-05,0.00020556300000000002,0.00011320369403727582
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,188,concatenate,301,301,3.5705000000000005e-05,3.5705000000000005e-05,0.00011004758897876157
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py,82,is_usable_for,5,5,3.5331000000000004e-05,0.00016753700000000002,0.00010889487092028078
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,206,_reshape_dispatcher,301,301,3.4994000000000004e-05,3.4994000000000004e-05,0.00010785619181410958
+cached,2,~,0,<built-in method builtins.iter>,150,150,3.4034e-05,3.4034e-05,0.00010489734332175244
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,314,wrapped,12,11,3.2013e-05,0.003355194,9.866835081857146e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1621,check_is_fitted,16,16,3.194e-05,0.00026301,9.844335504779847e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,701,__sklearn_tags__,34,34,3.1757e-05,0.00012557600000000002,9.787932455394289e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,296,__init__,60,60,3.1012e-05,3.9659e-05,9.558313483851992e-05
+cached,2,~,0,<method 'ravel' of 'numpy.ndarray' objects>,101,101,3.0704e-05,3.0704e-05,9.463383761388868e-05
+cached,2,~,0,<built-in method _operator.index>,200,200,3.0552e-05,3.0552e-05,9.416535326926546e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,45,_amin,100,100,3.0307000000000003e-05,0.00019746500000000002,9.341023047694516e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,497,set_num_threads,5,5,3.0104000000000002e-05,3.3539000000000005e-05,9.278455730616547e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,709,min,50,50,2.9958000000000004e-05,2.9958000000000004e-05,9.23345657646195e-05
+cached,2,~,0,<built-in method builtins.sorted>,19,19,2.9713e-05,2.9713e-05,9.157944297229918e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2333,_sum_dispatcher,203,203,2.9226e-05,2.9226e-05,9.007844378919718e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2732,_check_n_features,28,28,2.9094000000000003e-05,0.00011214800000000001,8.967160212149808e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,156,_get_symbol,30,30,2.8049000000000002e-05,7.0976e-05,8.64507722522135e-05
+cached,2,~,0,<built-in method builtins.max>,55,55,2.7278000000000002e-05,2.7278000000000002e-05,8.407444705678919e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2018,nonzero,50,50,2.7232000000000003e-05,0.00029365500000000003,8.393266889986374e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,1387,_diff_dispatcher,200,200,2.6896e-05,2.6896e-05,8.289707192753874e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,230,_get_output_config,12,12,2.6582e-05,6.4285e-05,8.192928189983027e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,1394,__sklearn_tags__,30,30,2.6301e-05,0.000131256,8.106320228904658e-05
+cached,2,~,0,<built-in method builtins.vars>,37,37,2.6267e-05,2.6267e-05,8.095840973827558e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_index_tricks_impl.py,792,__getitem__,200,200,2.5785e-05,2.5785e-05,7.947282122440461e-05
+cached,2,~,0,<built-in method math.prod>,50,50,2.5655e-05,2.5655e-05,7.907214382439793e-05
+cached,2,/usr/lib/python3.13/typing.py,2371,cast,250,250,2.5028e-05,2.5028e-05,7.713964590282718e-05
+cached,2,~,0,<method 'add' of 'set' objects>,100,100,2.4408e-05,2.4408e-05,7.522872291817987e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1166,__sklearn_tags__,34,34,2.3774000000000003e-05,9.3819e-05,7.327465005968569e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,372,isshape,50,50,2.3681000000000002e-05,3.0051e-05,7.298801161198859e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_unsupervised.py,135,__init__,5,5,2.3364000000000002e-05,3.1136e-05,7.20109751827415e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,358,iterable,50,50,2.3306e-05,3.6292000000000004e-05,7.183221141966159e-05
+cached,2,~,0,<method 'endswith' of 'str' objects>,181,181,2.2825000000000003e-05,2.2825000000000003e-05,7.034970503963682e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,310,is_satisfied_by,164,164,2.2676e-05,2.2676e-05,6.989046709655223e-05
+cached,2,~,0,<built-in method numpy.empty>,18,18,2.2673e-05,2.2673e-05,6.98812206950136e-05
+cached,2,~,0,<method 'items' of 'mappingproxy' objects>,50,50,2.2646000000000003e-05,2.2646000000000003e-05,6.979800308116607e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_csr.py,137,_swap,200,200,2.2098e-05,2.2098e-05,6.810899373344554e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,422,_check_algorithm_metric,6,6,2.1663000000000002e-05,2.3096e-05,6.676826551034622e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,190,supported_outputs,12,12,2.1198000000000003e-05,2.1198000000000003e-05,6.533507327186074e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_sputils.py,477,<genexpr>,150,150,2.1151e-05,2.1151e-05,6.519021298108908e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/getlimits.py,494,__new__,54,54,1.9957000000000002e-05,3.7378e-05,6.151014516871991e-05
+cached,2,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,1,1.9920000000000002e-05,1.9920000000000002e-05,6.139610621641032e-05
+cached,2,<frozen os>,712,__getitem__,5,5,1.9841000000000002e-05,4.1693e-05,6.11526176425601e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,382,__init__,5,5,1.8478e-05,2.7352000000000002e-05,5.695166921018222e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,927,effective_n_jobs,5,5,1.8464e-05,0.00012207,5.690851933633535e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2472,_any_dispatcher,106,106,1.832e-05,1.832e-05,5.646469206248178e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,562,fit,1,1,1.7945000000000002e-05,0.008834796,5.5308891870154775e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,2310,_get_feature_names,28,28,1.7783000000000002e-05,3.8129e-05,5.4809586187069516e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1778,check_scalar,10,10,1.7637e-05,3.8798000000000004e-05,5.435959464552353e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,115,empty_like,150,150,1.7349e-05,1.7349e-05,5.347194009781639e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,581,__init__,5,5,1.7112e-05,0.00029772100000000003,5.274147437626573e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,592,__exit__,5,5,1.7057e-05,0.000346214,5.257195701472443e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,827,info,5,5,1.7036e-05,0.000224443,5.250723220395412e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/_lib/_array_api_override.py,69,array_namespace,50,50,1.703e-05,1.703e-05,5.2488739400876893e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,596,is_satisfied_by,19,19,1.6407e-05,3.8498e-05,5.056857001469097e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1354,_name_estimators,1,1,1.6376e-05,2.0811e-05,5.0473023865458596e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,699,_set_threadpool_limits,5,5,1.6335000000000002e-05,4.702e-05,5.034665637776418e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,1106,copyto,110,110,1.5981e-05,1.5981e-05,4.925558099620749e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,899,fit,6,6,1.5713e-05,0.006924121,4.842956912542446e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,512,_fit,1,1,1.5562e-05,0.001026449,4.796416691464746e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2875,_cumsum_dispatcher,108,108,1.5341e-05,1.5341e-05,4.7283015334636075e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,75,_count_reduce_items,2,2,1.5293e-05,1.7796e-05,4.713507291001822e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,99,_handle_zeros_in_scale,6,6,1.4983e-05,4.097e-05,4.617961141769456e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,870,limit,5,5,1.4570000000000001e-05,0.000312291,4.490669013921176e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,588,can_cast,100,100,1.3538000000000002e-05,1.3538000000000002e-05,4.172592800992786e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py,263,_flip_dispatcher,100,100,1.3103000000000001e-05,1.3103000000000001e-05,4.0385199786828534e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,132,num_threads,15,15,1.2727e-05,0.000143472,3.9226317460655325e-05
+cached,2,/mnt/data/profiling_work/bank-churn-final-project-v3/optimization/profile_knn.py,26,run_search,1,1,1.1878e-05,0.32450193800000005,3.6609585825226994e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,378,split,6,6,1.1380000000000001e-05,0.001400404,3.5074683169816735e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_bunch.py,36,__getitem__,3,3,1.0924e-05,1.2097000000000001e-05,3.36692301359471e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,404,_check_method_params,1,1,1.0827e-05,1.8157000000000003e-05,3.337026315286518e-05
+cached,2,<string>,2,__init__,62,62,1.0521000000000001e-05,1.0521000000000001e-05,3.242713019592635e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_array_api.py,127,_check_array_api_dispatch,63,63,1.0500000000000001e-05,1.0500000000000001e-05,3.236240538515604e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_set_output.py,265,_wrap_data_with_container,12,12,1.0215000000000001e-05,7.450000000000001e-05,3.148399723898752e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,130,get_active_backend,5,5,9.967000000000001e-06,0.00010151100000000001,3.07196280451286e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_data.py,24,dtype,50,50,9.948e-06,9.948e-06,3.066106750205069e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,1009,__init__,1,1,9.863e-06,1.6554e-05,3.039908612512324e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,850,split,1,1,9.805e-06,9.3088e-05,3.0220322362043328e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,300,is_satisfied_by,33,33,9.416000000000001e-06,1.8109000000000002e-05,2.9021372295869455e-05
+cached,2,~,0,<method 'startswith' of 'str' objects>,75,75,9.346e-06,9.346e-06,2.880562292663508e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2584,_all_dispatcher,51,51,9.273e-06,9.273e-06,2.858062715586209e-05
+cached,2,<frozen os>,811,getenv,5,5,9.233000000000001e-06,5.5412000000000004e-05,2.845734180201388e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,2524,array_equal,1,1,9.133e-06,2.036e-05,2.8149128417393345e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3185,_min_dispatcher,57,57,9.037e-06,9.037e-06,2.785324356815763e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,51,__init__,5,5,8.874e-06,8.874e-06,2.735085575122616e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1442,_searchsorted_dispatcher,50,50,8.502000000000001e-06,8.502000000000001e-06,2.620430196043778e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_base.py,401,__init__,6,6,8.223e-06,8.223e-06,2.5344386617346488e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/parallel.py,111,_get_config_param,25,25,8.184e-06,8.184e-06,2.522418339734448e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_pairwise_distances_reduction/_dispatcher.py,116,is_numpy_c_ordered,10,10,8.085e-06,1.2580000000000002e-05,2.491905214657015e-05
+cached,2,~,0,<built-in method numpy.arange>,3,3,8.062e-06,8.062e-06,2.4848163068107428e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,3047,_max_dispatcher,56,56,7.943e-06,7.943e-06,2.448138914040899e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,648,_check_params,5,5,7.886e-06,9.146e-06,2.430570751117529e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_param_validation.py,597,<genexpr>,19,19,7.5380000000000005e-06,1.5092e-05,2.323312493269583e-05
+cached,2,<frozen os>,794,encode,5,5,7.399000000000001e-06,1.2487000000000001e-05,2.280470832807329e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/lib/_arraysetops_impl.py,1055,_isin_dispatcher,50,50,7.293e-06,7.293e-06,2.2478002140375524e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_matrix.py,65,get_shape,50,50,7.021e-06,7.021e-06,2.1639661734207673e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,391,where,50,50,7.021e-06,7.021e-06,2.1639661734207673e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,964,_sort_dispatcher,51,51,7.000000000000001e-06,7.000000000000001e-06,2.157493692343736e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,533,__sklearn_tags__,4,4,6.978000000000001e-06,2.8391000000000003e-05,2.1507129978820844e-05
+cached,2,~,0,<built-in method _operator.lt>,27,27,6.900000000000001e-06,6.900000000000001e-06,2.1266723538816828e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,92,_zeros_like_dispatcher,50,50,6.6990000000000006e-06,6.6990000000000006e-06,2.0647214635729553e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,886,_reset,6,6,6.638000000000001e-06,9.593000000000001e-06,2.0459204471111028e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/scipy/sparse/_csr.py,55,tocsr,50,50,6.5970000000000005e-06,6.5970000000000005e-06,2.033283698341661e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,2014,_nonzero_dispatcher,50,50,6.486e-06,6.486e-06,1.9990720126487816e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/externals/array_api_compat/common/_aliases.py,147,zeros,6,6,6.4000000000000006e-06,1.9389e-05,1.9725656615714158e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_tags.py,132,<lambda>,28,28,6.341000000000001e-06,6.341000000000001e-06,1.9543810718788044e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,394,_full_like_dispatcher,50,50,6.3100000000000006e-06,6.3100000000000006e-06,1.9448264569555677e-05
+cached,2,/usr/lib/python3.13/inspect.py,2901,__init__,50,50,6.2860000000000005e-06,6.2860000000000005e-06,1.937429335724675e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,698,result_type,50,50,6.2520000000000004e-06,6.2520000000000004e-06,1.926950080647577e-05
+cached,2,<frozen os>,798,decode,5,5,6.1910000000000005e-06,9.365000000000001e-06,1.9081490641857244e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_unsupervised.py,158,fit,5,5,6.15e-06,0.0007713720000000001,1.8955123154162823e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_bunch.py,30,__init__,3,3,6.018000000000001e-06,6.018000000000001e-06,1.8548281486463718e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1471,_fit_transform_one,1,1,5.929e-06,0.0009001030000000001,1.8273971574151443e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1125,_argsort_dispatcher,50,50,5.889000000000001e-06,5.889000000000001e-06,1.815068622030323e-05
+cached,2,~,0,<method 'mean' of 'numpy.ndarray' objects>,2,2,5.869e-06,0.000142611,1.8089043543379124e-05
+cached,2,~,0,<method 'repeat' of 'numpy.ndarray' objects>,2,2,5.689e-06,5.689e-06,1.753425945106216e-05
+cached,2,/usr/lib/python3.13/inspect.py,302,isclass,16,16,5.174e-06,1.4881e-05,1.5946960520266412e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/metaestimators.py,87,_validate_names,1,1,5.117e-06,5.3209000000000005e-05,1.577127889103271e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,198,__init__,1,1,5.067e-06,5.518e-06,1.561717219872244e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,1378,make_pipeline,1,1,4.916e-06,2.6138000000000003e-05,1.5151769987945436e-05
+cached,2,/usr/lib/python3.13/random.py,893,getrandbits,1,1,4.5380000000000004e-06,7.131000000000001e-06,1.3986723394079821e-05
+cached,2,~,0,<method 'encode' of 'str' objects>,5,5,4.498e-06,4.498e-06,1.3863438040231606e-05
+cached,2,<frozen _collections_abc>,808,get,5,5,4.486e-06,4.6179e-05,1.382645243407714e-05
+cached,2,/mnt/data/profiling_work/bank-churn-final-project-v3/src/churn/functions.py,142,_cv,1,1,4.416000000000001e-06,1.7045e-05,1.3610703064842769e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,452,__sklearn_tags__,4,4,4.357e-06,3.2748e-05,1.3428857167916654e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/parallel.py,187,_get_threadpool_controller,5,5,4.147e-06,4.147e-06,1.2781609060213534e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,490,indexable,2,2,4.055e-06,3.6274000000000005e-05,1.2498052746362641e-05
+cached,2,~,0,<built-in method _operator.ge>,12,12,3.915000000000001e-06,3.915000000000001e-06,1.2066554007893896e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1170,check_X_y,1,1,3.875e-06,0.000202059,1.1943268654045681e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,290,_validate_steps,1,1,3.8050000000000004e-06,5.8907000000000004e-05,1.1727519284811308e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,327,_iter,2,2,3.637e-06,3.807e-06,1.1209720798648811e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/neighbors/_classification.py,221,fit,1,1,3.6050000000000002e-06,0.007580239000000001,1.111109251557024e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/metaestimators.py,35,_get_params,2,2,3.5840000000000003e-06,0.00010848,1.1046367704799928e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,405,check_memory,1,1,3.576e-06,2.0130000000000002e-05,1.1021710634030286e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,470,_make_indexable,6,6,3.536e-06,1.0577e-05,1.0898425280182072e-05
+cached,2,/usr/lib/python3.13/inspect.py,399,_has_code_flag,1,1,3.535e-06,8.092e-06,1.0895343146335866e-05
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,346,__init__,1,1,3.356e-06,9.585e-06,1.0343641187865112e-05
+cached,2,~,0,<method 'argmax' of 'numpy.ndarray' objects>,1,1,3.2950000000000002e-06,3.2950000000000002e-06,1.0155631023246585e-05
+cached,2,~,0,<method 'decode' of 'bytes' objects>,5,5,3.174e-06,3.174e-06,9.78269282785574e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,772,__init__,1,1,3.044e-06,1.2629e-05,9.382015427849046e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,851,fit_transform,1,1,2.876e-06,0.000882657,8.864216941686549e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,109,_store_backend_factory,1,1,2.815e-06,5.4180000000000005e-06,8.676206777068024e-06
+cached,2,/mnt/data/profiling_work/bank-churn-final-project-v3/optimization/search.py,16,<genexpr>,11,11,2.725e-06,3.4160000000000004e-06,8.398814730909543e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/multiclass.py,201,check_classification_targets,1,1,2.7040000000000003e-06,0.00022910900000000002,8.334089920139231e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,1044,cache,1,1,2.655e-06,1.5363000000000002e-05,8.18306536167517e-06
+cached,2,/usr/lib/python3.13/functools.py,440,_unwrap_partialmethod,1,1,2.604e-06,3.445e-06,8.025876535518697e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,325,__call__,1,1,2.453e-06,0.0009025560000000001,7.560474324741692e-06
+cached,2,~,0,<method 'keys' of 'dict' objects>,5,5,2.4230000000000003e-06,2.4230000000000003e-06,7.468010309355532e-06
+cached,2,~,0,<built-in method _operator.gt>,11,11,2.4220000000000003e-06,2.4220000000000003e-06,7.4649281755093265e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,249,get_params,2,2,2.364e-06,0.00011084400000000001,7.286164412429417e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/preprocessing/_data.py,881,__init__,6,6,2.364e-06,2.364e-06,7.286164412429417e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_metadata_requests.py,160,_routing_enabled,3,3,2.3440000000000003e-06,5.789e-06,7.224521735505311e-06
+cached,2,~,0,<built-in method _operator.le>,6,6,2.2930000000000003e-06,2.2930000000000003e-06,7.067332909348839e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1250,argmax,1,1,2.183e-06,8.843e-06,6.728298186266251e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,1418,may_share_memory,11,11,2.105e-06,2.105e-06,6.487891746262235e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/_parallel_backends.py,649,effective_n_jobs,5,5,2.0950000000000003e-06,2.0950000000000003e-06,6.457070407800181e-06
+cached,2,~,0,<method 'intersection' of 'set' objects>,1,1,2.013e-06,2.013e-06,6.204335432411344e-06
+cached,2,~,0,<built-in method posix.urandom>,1,1,1.973e-06,1.973e-06,6.08105007856313e-06
+cached,2,/usr/lib/python3.13/inspect.py,422,_has_coroutine_mark,1,1,1.8730000000000001e-06,2.694e-06,5.772836693942596e-06
+cached,2,/usr/lib/python3.13/inspect.py,437,iscoroutinefunction,1,1,1.6820000000000002e-06,1.2468000000000002e-05,5.184149129317377e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py,66,_all,1,1,1.6420000000000001e-06,7.23e-06,5.060863775469164e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py,1338,_check_y,1,1,1.622e-06,4.063e-05,4.999221098545057e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/base.py,1183,is_classifier,1,1,1.543e-06,1.36e-05,4.755732524694835e-06
+cached,2,~,0,<method 'all' of 'numpy.ndarray' objects>,1,1,1.343e-06,8.573e-06,4.1393057554537675e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/_user_interface.py,35,_print_elapsed_time,4,4,9.81e-07,9.81e-07,3.0235733031274357e-06
+cached,2,/usr/lib/python3.13/functools.py,435,_unwrap_partial,3,3,7.310000000000001e-07,1.0620000000000002e-06,2.2530398415761017e-06
+cached,2,~,0,<built-in method time.time>,1,1,6.61e-07,6.61e-07,2.0372904723417275e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,385,_final_estimator,2,2,6.210000000000001e-07,6.210000000000001e-07,1.9140051184935144e-06
+cached,2,~,0,<built-in method from_bytes>,1,1,6.2e-07,6.2e-07,1.910922984647309e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/threadpoolctl.py,589,__enter__,5,5,5.81e-07,5.81e-07,1.7907197646453008e-06
+cached,2,/usr/lib/python3.13/inspect.py,306,ismethod,2,2,5.71e-07,8.210000000000001e-07,1.7598984261832474e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,344,__len__,1,1,5.51e-07,6.61e-07,1.6982557492591406e-06
+cached,2,~,0,<method 'lower' of 'str' objects>,2,2,5.1e-07,5.1e-07,1.5718882615647218e-06
+cached,2,~,0,<function Bunch.__getitem__ at 0x7fba19278720>,3,3,4.51e-07,4.51e-07,1.390042364638607e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/multiarray.py,927,bincount,6,6,4.51e-07,4.51e-07,1.390042364638607e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,216,__init__,1,1,4.11e-07,4.11e-07,1.2667570107903936e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,397,_log_message,2,2,3.9e-07,3.9e-07,1.2020322000200815e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/logger.py,67,__init__,1,1,3.8100000000000004e-07,3.8100000000000004e-07,1.1742929954042336e-06
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/pipeline.py,433,_get_metadata_for_step,2,2,3.2100000000000003e-07,3.2100000000000003e-07,9.893649646319132e-07
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/sklearn/model_selection/_split.py,415,get_n_splits,1,1,2.5000000000000004e-07,2.5000000000000004e-07,7.705334615513344e-07
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/joblib/memory.py,322,__init__,1,1,2.4000000000000003e-07,2.4000000000000003e-07,7.39712123089281e-07
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/fromnumeric.py,1246,_argmax_dispatcher,1,1,1.6e-07,1.6e-07,4.93141415392854e-07
+cached,2,/opt/pyvenv/lib/python3.13/site-packages/numpy/_core/numeric.py,2505,_array_equal_dispatcher,1,1,1.5000000000000002e-07,1.5000000000000002e-07,4.623200769308006e-07

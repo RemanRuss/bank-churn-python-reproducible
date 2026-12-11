@@ -14,13 +14,13 @@ make demo
 
 This creates a local virtual environment if necessary, installs flexible dependencies and runs the existing four-model benchmark on all 10,000 real observations with one timing repetition. The output is `results/reproduction/demo/`. No synthetic data or additional data download is required for the complete archive. `--synthetic` remains an optional original command-line flag, not the submitted demonstration.
 
-To run the test suite, all main and supplementary benchmarks with three repetitions, and write their tables and figures:
+To run the test suite, all main and supplementary benchmarks and KNN profiling with three repetitions, and write their tables and figures:
 
 ```sh
 make all
 ```
 
-`make all` automatically includes setup; no separate `make setup` is required. Output goes to `results/reproduction/final/` and `results/reproduction/extra/`. The historical Windows results under `results/final/` and `results/extra/` are not overwritten. On another machine, speedups and memory readings may differ. The one-repeat demo is intended to run in under 30 minutes; installation and computation times depend on the machine and network. For a one-repeat complete experiment use `make all REPEATS=1`.
+`make all` automatically includes setup; no separate `make setup` is required. Output goes to `results/reproduction/final/`, `results/reproduction/extra/` and `results/reproduction/profile/`. The historical Windows results under `results/final/` and `results/extra/` are not overwritten. On another machine, speedups and memory readings may differ. The one-repeat demo is intended to run in under 30 minutes; installation and computation times depend on the machine and network. For a one-repeat complete experiment use `make all REPEATS=1`.
 
 ### Environment
 
@@ -40,6 +40,8 @@ Full benchmarks:
 python demo.py --repeats 3 --output results/reproduction/final
 python extra_experiments.py --repeats 3 --jobs 2 --output results/reproduction/extra
 python -m optimization.verify_results
+python -m optimization.profile_knn --repeats 3
+python -m optimization.verify_profile --output results/reproduction/profile
 ```
 
 GNU Make targets use Python for directory/file operations instead of Unix-only shell utilities. `make test`, `make benchmark`, `make stability`, `make memory`, `make figures`, and `make verify` also prepare the environment automatically. `make clean` removes generated reproduction outputs and legacy intermediate artifacts, not the historical benchmark evidence. The older Python conversion pipeline is still available via `make reproduce` (data preparation, training, analysis and HTML report); it is not the final optimization experiment.
@@ -50,7 +52,24 @@ Data: [Bank Customer Churn Dataset, Gaurav Topre, Kaggle](https://www.kaggle.com
 
 Eight numeric predictors are retained after excluding customer ID, country and gender. Use the original 80/20 stratified split, seed 123, and five-fold stratified CV. Training-set medians are used for imputation; scaling is fitted within CV folds for scaled models. The dataset has no missing predictor values, so the outer training imputation introduces no within-CV leakage for this dataset. Generalizing to datasets with missing predictors would require fold-local imputation. The held-out metric is ROC AUC (plus accuracy); search-plus-refit timings exclude held-out prediction. Main archived timings are medians of three repeats, with native BLAS/OpenMP limited to one thread. The reference is a controlled serial workflow, not all possible optimized scikit-learn configurations.
 
-## Results (original Windows measurements)
+## Report results
+
+The one-pass demo ran in 38.25 seconds on Linux with Python 3.12.16 and scikit-learn 1.8.0 after installation. Compare the KNN rows in `results/reproduction/demo/benchmark.csv`. Both select k = 23 with test AUC 0.815962.
+
+The report uses three-repeat Windows medians in `results/report_reference/`. Faster tuning can help retention teams refresh customer scores. The report also discusses prospective credit risk validation using later cohorts.
+
+| Method | Baseline (s) | New (s) | Speedup |
+|---|---:|---:|---:|
+| KNN reuse |1.872|0.246|7.60x|
+| Tree halving |0.972|1.511|0.64x|
+| Custom logistic |0.029|0.031|0.93x|
+| SVM halving |11.639|36.367|0.32x|
+| SVM parallel |11.133|6.449|1.73x|
+| SVM kernel reuse |11.133|6.868|1.62x|
+
+The final two rows use a separate serial baseline. Batch size 32 cut sampled incremental peak RSS by 96.3%.
+
+## Archived Windows results from the earlier run
 
 | Method | Baseline (s) | New (s) | Speedup | Test AUC |
 |---|---:|---:|---:|---:|
@@ -86,3 +105,11 @@ probabilities = model.predict_proba(X_test)[:, 1]
 ```
 
 ExactKNN supports different batch sizes and multiclass label voting. Computed-distance ties are resolved by original training index; near-ties may differ across arithmetic methods or library versions. Cached search may differ from separate sklearn neighbor queries at tie boundaries. RBF kernel storage is quadratic, and its memory guard covers explicit arrays only. Halving need not outperform full grid search; the sampled RSS delta is not total memory. See the report for the original trade-offs. Use `python -m optimization.verify_results` to check the key rounded report claims against archived data without rerunning benchmarks.
+
+## Baseline profiling (added December 8, 2026)
+
+Run `make profile` to reproduce the function-level KNN diagnostic on the full real dataset without repeating the other benchmarks. `make verify-profile` verifies the archived profile; `make all` also includes the new diagnostic. New outputs go to `results/reproduction/profile/`, preserving `results/profiling_reference/`. The archived profiling run uses Linux, Python 3.13.5, scikit-learn 1.8.0 and one native thread, independently of the Windows timing benchmarks. Three profiles per method were collected; the representative run is the middle run by profiled total.
+
+The original grid spent 1.993 of 2.681 profiled seconds (74.3%) in `kneighbors`; 50 queries fell to 5, while 50 ROC AUC evaluations remained. Scaler fits and estimator fits fell from 51 to 6 (including final refit). Test AUC was 0.81596157 for both, k = 23, and maximum probability difference was zero. These profiled timings include profiler overhead and are not the unprofiled Windows speedup.
+
+See `docs/PROFILING.md` for phase boundaries and interpretation, full function tables (self vs cumulative time), raw `.prof` files and limitations.
